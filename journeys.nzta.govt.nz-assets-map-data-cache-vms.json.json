@@ -17,7 +17,7 @@
         "description": "SH59 Acheron T2 - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/ACHERON",
-        "lastUpdated": "2026-11-28T14:00:15.347+13:00",
+        "lastUpdated": "2026-11-29T17:30:16.560+13:00",
         "name": "SH59 Acheron T2 - Southbound",
         "regions": [
           {
@@ -140,6 +140,53 @@
         ],
         "type": "vms",
         "uniq": "Traffic-time-sign-33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.318848,
+          -41.115936
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 42,
+        "currentMessage": "REMUTAKA HILL[nl]WIND GUSTS[nl]TAKE EXTRA CARE",
+        "description": "SH2 Featherston - Southbound",
+        "direction": "Southbound",
+        "identifier": "$WLG://signs/FTH01",
+        "lastUpdated": "2026-11-29T18:32:46.540+13:00",
+        "name": "SH2 Featherston - Southbound",
+        "regions": [
+          {
+            "id": "9",
+            "name": "Wellington"
+          }
+        ],
+        "ways": [
+          {
+            "id": "73",
+            "name": "002"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "9",
+            "name": "SH2"
+          }
+        ],
+        "legs": [
+          {
+            "id": "featherston-to-upper-hutt",
+            "name": "Featherston to Upper Hutt",
+            "totalLength": "31.735"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-42"
       }
     },
     {
@@ -277,6 +324,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          174.978188,
+          -41.148876
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 52,
+        "currentMessage": "SH58 HAYWARDS[nl]TO PAUATAHANUI[np]ROAD CLOSING[nl]6-10 DEC 9PM-4AM",
+        "description": "SH58 Haywards - Westbound",
+        "direction": "Westbound",
+        "identifier": "$WLG://signs/HAY02",
+        "lastUpdated": "2026-11-29T10:00:16.563+13:00",
+        "name": "SH58 Haywards - Westbound",
+        "regions": [
+          {
+            "id": "9",
+            "name": "Wellington"
+          }
+        ],
+        "ways": [
+          {
+            "id": "1234",
+            "name": "058"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "12",
+            "name": "SH58"
+          }
+        ],
+        "legs": [
+          {
+            "id": "haywards-sh2-to-pauatahanui",
+            "name": "Haywards (SH2) to Pauatahanui",
+            "totalLength": "9.1836033260957"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-52"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           173.39675,
           -41.223242
         ]
@@ -335,7 +429,7 @@
         "description": "SH7 Hanmer Springs - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/HNM01",
-        "lastUpdated": "2026-11-27T18:00:14.323+13:00",
+        "lastUpdated": "2026-11-29T16:00:46.463+13:00",
         "name": "SH7 Hanmer Springs - Northbound",
         "regions": [
           {
@@ -371,53 +465,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          174.811277,
-          -41.248692
-        ]
-      },
-      "properties": {
-        "featureType": "vmssign",
-        "id": 61,
-        "currentMessage": "SH1 INCIDENT[nl]NGAURANGA GORGE[nl]TAKE EXTRA CARE",
-        "description": "Hutt Road - Northbound",
-        "direction": "Northbound",
-        "identifier": "$WLG://signs/HUTTRD",
-        "lastUpdated": "2026-11-29T04:16:46.543+13:00",
-        "name": "Hutt Road - Northbound",
-        "regions": [
-          {
-            "id": "9",
-            "name": "Wellington"
-          }
-        ],
-        "ways": [
-          {
-            "id": "1232",
-            "name": "01N"
-          }
-        ],
-        "journeys": [
-          {
-            "id": "10",
-            "name": "SH1"
-          }
-        ],
-        "legs": [
-          {
-            "id": "tawa-to-ngauranga",
-            "name": "Tawa to Ngauranga",
-            "totalLength": "8.265"
-          }
-        ],
-        "type": "vms",
-        "uniq": "Traffic-time-sign-61"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           174.868925,
           -41.083817
         ]
@@ -425,11 +472,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 69,
-        "currentMessage": "HEAVY[nl]VEHICLES[np]KEEP RIGHT[nl]FOR 2KM",
+        "currentMessage": "SH58[nl]PAUATAHANUI[nl]TO HAYWARDS[np]ROAD CLOSING[nl]6-10 DEC[nl]9PM TO 4AM",
         "description": "SH59 James Street T2 - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/JAMESST",
-        "lastUpdated": "2026-11-28T14:00:15.347+13:00",
+        "lastUpdated": "2026-11-29T10:00:16.563+13:00",
         "name": "SH59 James Street T2 - Southbound",
         "regions": [
           {
@@ -472,11 +519,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 75,
-        "currentMessage": "TERRACE TUNNEL[nl]CLOSING NORTHBOUND[nl]SUN-THU 9PM-4:30AM",
+        "currentMessage": "TERRACE TUNNEL[nl]CLOSING NORTHBOUND[nl]TONIGHT 9PM-4:30AM",
         "description": "SH1 Karo Drive - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/KARO-NB",
-        "lastUpdated": "2026-11-27T17:20:14.143+13:00",
+        "lastUpdated": "2026-11-30T04:18:17.547+13:00",
         "name": "SH1 Karo Drive - Northbound",
         "regions": [
           {
@@ -559,6 +606,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          174.947879,
+          -41.177294
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 91,
+        "currentMessage": "SH58 PAUATAHANUI[nl]TO HAYWARDS[nl]ROAD CLOSING[nl]6-10 DEC NIGHTS[np]SH58 PAUATAHANUI[nl]TO HAYWARDS[nl]ROAD CLOSING[nl]9PM TO 4AM",
+        "description": "SH2 Liverton - Northbound",
+        "direction": "Northbound",
+        "identifier": "$WLG://signs/LIV01",
+        "lastUpdated": "2026-11-29T10:00:16.563+13:00",
+        "name": "SH2 Liverton - Northbound",
+        "regions": [
+          {
+            "id": "9",
+            "name": "Wellington"
+          }
+        ],
+        "ways": [
+          {
+            "id": "80",
+            "name": "002"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "9",
+            "name": "SH2"
+          }
+        ],
+        "legs": [
+          {
+            "id": "petone-to-lower-hutt",
+            "name": "Petone to Lower Hutt",
+            "totalLength": "12.856915494129"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-91"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           174.869987,
           -41.102461
         ]
@@ -570,7 +664,7 @@
         "description": "SH59 Marina T2 - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/MARINA",
-        "lastUpdated": "2026-11-28T14:00:45.300+13:00",
+        "lastUpdated": "2026-11-29T14:01:16.547+13:00",
         "name": "SH59 Marina T2 - Northbound",
         "regions": [
           {
@@ -617,7 +711,7 @@
         "description": "SH6 Murchison - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/MCH01",
-        "lastUpdated": "2026-11-27T18:00:14.323+13:00",
+        "lastUpdated": "2026-11-29T16:00:46.463+13:00",
         "name": "SH6 Murchison - Southbound",
         "regions": [
           {
@@ -747,6 +841,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          174.979248,
+          -41.15586
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 113,
+        "currentMessage": "SH58 HAYWARDS[nl]TO PAUATAHANUI[np]ROAD CLOSING[nl]6-10 DEC 9PM-4AM",
+        "description": "SH2 Manor Park - Southwest",
+        "direction": "Southwest",
+        "identifier": "$WLG://signs/MPK01",
+        "lastUpdated": "2026-11-29T10:00:16.563+13:00",
+        "name": "SH2 Manor Park - Southwest",
+        "regions": [
+          {
+            "id": "9",
+            "name": "Wellington"
+          }
+        ],
+        "ways": [
+          {
+            "id": "77",
+            "name": "002"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "9",
+            "name": "SH2"
+          }
+        ],
+        "legs": [
+          {
+            "id": "silverstream-to-lower-hutt",
+            "name": "Silverstream to Lower Hutt",
+            "totalLength": "2.799"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-113"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           172.86344,
           -42.714531
         ]
@@ -801,11 +942,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 134,
-        "currentMessage": "SH1 BLENHEIM[nl]ROAD CLOSING[nl]SUN-THU NIGHTS[nl]7PM TO 6AM",
+        "currentMessage": "SH1 BLENHEIM[nl]ROAD CLOSED[nl]FOLLOW DETOUR",
         "description": "SH1 Picton - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/PIC01",
-        "lastUpdated": "2026-11-28T06:18:14.713+13:00",
+        "lastUpdated": "2026-11-29T18:57:17.810+13:00",
         "name": "SH1 Picton - Southbound",
         "regions": [
           {
@@ -899,7 +1040,7 @@
         "description": "SH7 Reefton - Southeast",
         "direction": "Southeast",
         "identifier": "$WLG://signs/RFN01",
-        "lastUpdated": "2026-11-27T18:00:14.323+13:00",
+        "lastUpdated": "2026-11-29T16:00:46.463+13:00",
         "name": "SH7 Reefton - Southeast",
         "regions": [
           {
@@ -942,11 +1083,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 152,
-        "currentMessage": "SH53 FEATHERSTON[nl]ROAD CLOSING[np]WEDNESDAY[nl]9AM TO 5PM",
+        "currentMessage": "REMUTAKA HILL[nl]WIND GUSTS[np]REMUTAKA HILL[nl]TAKE EXTRA CARE",
         "description": "SH2 Remutaka Hill - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/RIH01",
-        "lastUpdated": "2026-11-28T09:03:15.300+13:00",
+        "lastUpdated": "2026-11-29T18:32:46.540+13:00",
         "name": "SH2 Remutaka Hill - Northbound",
         "regions": [
           {
@@ -1083,11 +1224,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 163,
-        "currentMessage": "TERRACE TUNNEL[nl]CLOSING[np]SUN-THU NIGHTS[nl]9PM-4:30AM",
+        "currentMessage": "TERRACE TUNNEL[nl]CLOSING[np]NORTHBOUND[nl]9PM-4:30AM",
         "description": "SH1 Sussex St - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/SUSSEX-NB",
-        "lastUpdated": "2026-11-27T03:59:12.790+13:00",
+        "lastUpdated": "2026-11-30T04:18:17.547+13:00",
         "name": "SH1 Sussex St - Northbound",
         "regions": [
           {
@@ -1224,11 +1365,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 178,
-        "currentMessage": "GLENSIDE OFFRAMP[nl]CLOSING[np]FROM SUNDAY[nl]AT 8PM",
+        "currentMessage": "GLENSIDE OFFRAMP[nl]CLOSURE TONIGHT[nl]POSTPONED",
         "description": "SH1 Tawa - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/TWA01",
-        "lastUpdated": "2026-11-27T14:25:44.140+13:00",
+        "lastUpdated": "2026-11-29T21:35:18.243+13:00",
         "name": "SH1 Tawa - Southbound",
         "regions": [
           {
@@ -1257,6 +1398,53 @@
         ],
         "type": "vms",
         "uniq": "Traffic-time-sign-178"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.856434,
+          -41.118106
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 190,
+        "currentMessage": "SH58 PAUATAHANUI[nl]TO HAYWARDS[nl]ROAD CLOSING[nl]6-10DEC NIGHTS",
+        "description": "SH59 Whitford Brown - Northbound",
+        "direction": "Northbound",
+        "identifier": "$WLG://signs/WHB01",
+        "lastUpdated": "2026-11-29T10:00:16.563+13:00",
+        "name": "SH59 Whitford Brown - Northbound",
+        "regions": [
+          {
+            "id": "9",
+            "name": "Wellington"
+          }
+        ],
+        "ways": [
+          {
+            "id": "1227",
+            "name": "059"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "341",
+            "name": "SH59"
+          }
+        ],
+        "legs": [
+          {
+            "id": "paremata-to-keneperu-interchange",
+            "name": "Paremata to Keneperu Interchange",
+            "totalLength": "6.538"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-190"
       }
     },
     {
@@ -1347,53 +1535,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          176.893515,
-          -37.998073
-        ]
-      },
-      "properties": {
-        "featureType": "vmssign",
-        "id": 205,
-        "currentMessage": "SH2 PUKEHINA[nl]ROADWORKS[np]SH2 PUKEHINA[nl]MON - FRI",
-        "description": "SH2 Awakeri - Westbound",
-        "direction": "Westbound",
-        "identifier": "$AKL://signs/AWA02",
-        "lastUpdated": "2026-11-28T06:30:14.773+13:00",
-        "name": "SH2 Awakeri - Westbound",
-        "regions": [
-          {
-            "id": "4",
-            "name": "Bay Of Plenty"
-          }
-        ],
-        "ways": [
-          {
-            "id": "367",
-            "name": "002"
-          }
-        ],
-        "journeys": [
-          {
-            "id": "42",
-            "name": "SH2"
-          }
-        ],
-        "legs": [
-          {
-            "id": "awakeri-to-taneatua",
-            "name": "Awakeri to Taneatua",
-            "totalLength": "13.02"
-          }
-        ],
-        "type": "vms",
-        "uniq": "Traffic-time-sign-205"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           174.309301,
           -35.729034
         ]
@@ -1401,11 +1542,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 213,
-        "currentMessage": "SH15 CLOSED[nl]OTAIKA VALLEY[nl]MON 4PM - 4AM[nl]PLAN AHEAD",
+        "currentMessage": "SH15 CLOSED[nl]OTAIKA VALLEY[nl]TODAY 4PM - 4AM[nl]FOLLOW DETOUR",
         "description": "SH1 Cheviot St - Southbound",
         "direction": "Southbound",
         "identifier": "$AKL://signs/CSW01",
-        "lastUpdated": "2026-11-27T04:00:12.530+13:00",
+        "lastUpdated": "2026-11-30T04:00:17.907+13:00",
         "name": "SH1 Cheviot St - Southbound",
         "regions": [
           {
@@ -1434,53 +1575,6 @@
         ],
         "type": "vms",
         "uniq": "Traffic-time-sign-213"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          174.617499,
-          -36.831825
-        ]
-      },
-      "properties": {
-        "featureType": "vmssign",
-        "id": 223,
-        "currentMessage": "SANTA PARADE[nl]QUEEN ST[nl]PLAN AHEAD[np]SANTA PARADE[nl]QUEEN ST[nl]SUNDAY",
-        "description": "SH16 Royal Rd - Southbound",
-        "direction": "Southbound",
-        "identifier": "$AKL://signs/ITS-Royalrd-E01",
-        "lastUpdated": "2026-11-27T12:33:44.030+13:00",
-        "name": "SH16 Royal Rd - Southbound",
-        "regions": [
-          {
-            "id": "2",
-            "name": "Auckland"
-          }
-        ],
-        "ways": [
-          {
-            "id": "15",
-            "name": "016"
-          }
-        ],
-        "journeys": [
-          {
-            "id": "1",
-            "name": "SH16"
-          }
-        ],
-        "legs": [
-          {
-            "id": "te-atatu-to-taupake-road",
-            "name": "Te Atatu to Taupake Road",
-            "totalLength": "11.348"
-          }
-        ],
-        "type": "vms",
-        "uniq": "Traffic-time-sign-223"
       }
     },
     {
@@ -1734,7 +1828,7 @@
         "description": "SH1 Ohinewai - Southbound",
         "direction": "Southbound",
         "identifier": "$AKL://signs/OHW01",
-        "lastUpdated": "2026-11-28T19:00:16.657+13:00",
+        "lastUpdated": "2026-11-29T23:53:47.733+13:00",
         "name": "SH1 Ohinewai - Southbound",
         "regions": [
           {
@@ -1824,11 +1918,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 262,
-        "currentMessage": "SANTA PARADE[nl]QUEEN ST[nl]PLAN AHEAD[np]SANTA PARADE[nl]QUEEN ST[nl]SUNDAY",
+        "currentMessage": "ROADWORKS:[nl]SHELLY BEACH RD[nl]OFFRAMP CLOSED",
         "description": "SH1 Esmonde Rd - Southbound",
         "direction": "Southbound",
         "identifier": "$AKL://signs/V-001-0490-S",
-        "lastUpdated": "2026-11-28T15:40:45.507+13:00",
+        "lastUpdated": "2026-11-29T20:23:17.843+13:00",
         "name": "SH1 Esmonde Rd - Southbound",
         "regions": [
           {
@@ -1871,11 +1965,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 263,
-        "currentMessage": "HARBOUR BRIDGE:[nl]LANE 4 OPEN",
+        "currentMessage": "HARBOUR BRIDGE:[nl]LANE 4 CLOSED",
         "description": "SH1 Fanshawe St - Northbound",
         "direction": "Northbound",
         "identifier": "$AKL://signs/V-001-0500-N",
-        "lastUpdated": "2026-11-27T18:53:45.340+13:00",
+        "lastUpdated": "2026-11-29T19:11:47.810+13:00",
         "name": "SH1 Fanshawe St - Northbound",
         "regions": [
           {
@@ -1911,19 +2005,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          174.783837,
-          -36.879374
+          174.738954,
+          -36.764209
         ]
       },
       "properties": {
         "featureType": "vmssign",
-        "id": 266,
-        "currentMessage": "SANTA PARADE[nl]QUEEN ST[nl]PLAN AHEAD[np]SANTA PARADE[nl]QUEEN ST[nl]SUNDAY",
-        "description": "SH1 Newmarket - Northbound",
+        "id": 276,
+        "currentMessage": "ROADWORKS:[nl]AFTER OTEHA VALLEY[nl]TAKE EXTRA CARE",
+        "description": "SH1 Link Dr - Northbound",
         "direction": "Northbound",
-        "identifier": "$AKL://signs/V-001-0510-N",
-        "lastUpdated": "2026-11-27T06:00:12.907+13:00",
-        "name": "SH1 Newmarket - Northbound",
+        "identifier": "$AKL://signs/V-001-4470-N",
+        "lastUpdated": "2026-11-29T18:50:17.977+13:00",
+        "name": "SH1 Link Dr - Northbound",
         "regions": [
           {
             "id": "2",
@@ -1932,7 +2026,7 @@
         ],
         "ways": [
           {
-            "id": "44",
+            "id": "38",
             "name": "01N"
           }
         ],
@@ -1944,13 +2038,13 @@
         ],
         "legs": [
           {
-            "id": "redoubt-rd-to-hobson-st",
-            "name": "Redoubt Rd to Hobson St",
-            "totalLength": "20.283491539539"
+            "id": "sh18-interchange-to-oteha",
+            "name": "SH18 Interchange to Oteha",
+            "totalLength": "9.0191029578275"
           }
         ],
         "type": "vms",
-        "uniq": "Traffic-time-sign-266"
+        "uniq": "Traffic-time-sign-276"
       }
     },
     {
@@ -1958,19 +2052,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          174.87923,
-          -36.973225
+          174.860295,
+          -36.99782
         ]
       },
       "properties": {
         "featureType": "vmssign",
-        "id": 271,
-        "currentMessage": "SANTA PARADE[nl]QUEEN ST[nl]PLAN AHEAD[np]SANTA PARADE[nl]QUEEN ST[nl]SUNDAY",
-        "description": "SH1 Tui Caspar - Northbound",
-        "direction": "Northbound",
-        "identifier": "$AKL://signs/V-001-0565-N",
-        "lastUpdated": "2026-11-28T13:48:15.293+13:00",
-        "name": "SH1 Tui Caspar - Northbound",
+        "id": 296,
+        "currentMessage": "SH1 SOUTHBOUND:[nl]ROADWORKS[nl]AFTER TAKANINI",
+        "description": "SH20 Cavendish Dr - Southbound",
+        "direction": "Southbound",
+        "identifier": "$AKL://signs/V-020-0530-S",
+        "lastUpdated": "2026-11-30T04:18:17.547+13:00",
+        "name": "SH20 Cavendish Dr - Southbound",
         "regions": [
           {
             "id": "2",
@@ -1979,289 +2073,7 @@
         ],
         "ways": [
           {
-            "id": "44",
-            "name": "01N"
-          }
-        ],
-        "journeys": [
-          {
-            "id": "3",
-            "name": "SH1"
-          }
-        ],
-        "legs": [
-          {
-            "id": "redoubt-rd-to-hobson-st",
-            "name": "Redoubt Rd to Hobson St",
-            "totalLength": "20.283491539539"
-          }
-        ],
-        "type": "vms",
-        "uniq": "Traffic-time-sign-271"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          176.260924,
-          -37.701277
-        ]
-      },
-      "properties": {
-        "featureType": "vmssign",
-        "id": 277,
-        "currentMessage": "SH2 PUKEHINA[nl]ROADWORKS[nl]UNTIL DEC 16[nl]6:30AM - 6:30PM[np]SH2 PUKEHINA[nl]ROADWORKS[nl]UNTIL DEC 16[nl]MON - FRI",
-        "description": "SH2 Bruce Rd - Eastbound",
-        "direction": "Eastbound",
-        "identifier": "$AKL://signs/V-002-0020-E",
-        "lastUpdated": "2026-11-27T18:30:13.913+13:00",
-        "name": "SH2 Bruce Rd - Eastbound",
-        "regions": [
-          {
-            "id": "4",
-            "name": "Bay Of Plenty"
-          }
-        ],
-        "ways": [
-          {
-            "id": "359",
-            "name": "002"
-          }
-        ],
-        "journeys": [
-          {
-            "id": "42",
-            "name": "SH2"
-          }
-        ],
-        "legs": [
-          {
-            "id": "tauranga-to-papamoa",
-            "name": "Tauranga to Papamoa",
-            "totalLength": "16.569"
-          }
-        ],
-        "type": "vms",
-        "uniq": "Traffic-time-sign-277"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          174.772656,
-          -36.853604
-        ]
-      },
-      "properties": {
-        "featureType": "vmssign",
-        "id": 281,
-        "currentMessage": "SANTA PARADE[nl]QUEEN ST[nl]PLAN AHEAD[np]SANTA PARADE[nl]QUEEN ST[nl]SUNDAY",
-        "description": "SH16 Stanley St - Westbound",
-        "direction": "Westbound",
-        "identifier": "$AKL://signs/V-016-0005-W",
-        "lastUpdated": "2026-11-28T15:38:15.327+13:00",
-        "name": "SH16 Stanley St - Westbound",
-        "regions": [
-          {
-            "id": "2",
-            "name": "Auckland"
-          }
-        ],
-        "ways": [
-          {
-            "id": "11",
-            "name": "016"
-          }
-        ],
-        "journeys": [
-          {
-            "id": "1",
-            "name": "SH16"
-          }
-        ],
-        "legs": [
-          {
-            "id": "great-north-to-rosebank",
-            "name": "Great North to Rosebank",
-            "totalLength": "8.555"
-          }
-        ],
-        "type": "vms",
-        "uniq": "Traffic-time-sign-281"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          174.734828,
-          -36.868062
-        ]
-      },
-      "properties": {
-        "featureType": "vmssign",
-        "id": 282,
-        "currentMessage": "SANTA PARADE[nl]QUEEN ST[nl]PLAN AHEAD[np]SANTA PARADE[nl]QUEEN ST[nl]SUNDAY",
-        "description": "SH16 Western Springs - Eastbound",
-        "direction": "Eastbound",
-        "identifier": "$AKL://signs/V-016-0010-E",
-        "lastUpdated": "2026-11-28T15:40:45.507+13:00",
-        "name": "SH16 Western Springs - Eastbound",
-        "regions": [
-          {
-            "id": "2",
-            "name": "Auckland"
-          }
-        ],
-        "ways": [
-          {
-            "id": "8",
-            "name": "016"
-          }
-        ],
-        "journeys": [
-          {
-            "id": "1",
-            "name": "SH16"
-          }
-        ],
-        "legs": [
-          {
-            "id": "st-lukes-to-newton",
-            "name": "St Lukes to Newton",
-            "totalLength": "2.8267053808904"
-          }
-        ],
-        "type": "vms",
-        "uniq": "Traffic-time-sign-282"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          174.65177,
-          -36.793226
-        ]
-      },
-      "properties": {
-        "featureType": "vmssign",
-        "id": 289,
-        "currentMessage": "SANTA PARADE[nl]QUEEN ST[nl]PLAN AHEAD[np]SANTA PARADE[nl]QUEEN ST[nl]SUNDAY",
-        "description": "SH18 Clarks Lane - Westbound",
-        "direction": "Westbound",
-        "identifier": "$AKL://signs/V-018-0100-W",
-        "lastUpdated": "2026-11-27T19:39:45.627+13:00",
-        "name": "SH18 Clarks Lane - Westbound",
-        "regions": [
-          {
-            "id": "2",
-            "name": "Auckland"
-          }
-        ],
-        "ways": [
-          {
-            "id": "25",
-            "name": "018"
-          }
-        ],
-        "journeys": [
-          {
-            "id": "2",
-            "name": "SH18"
-          }
-        ],
-        "legs": [
-          {
-            "id": "greenhithe-to-sh16-sh18-interchange",
-            "name": "Greenhithe to SH16 / SH18 Interchange",
-            "totalLength": "5.3036558150051"
-          }
-        ],
-        "type": "vms",
-        "uniq": "Traffic-time-sign-289"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          174.681688,
-          -36.777671
-        ]
-      },
-      "properties": {
-        "featureType": "vmssign",
-        "id": 290,
-        "currentMessage": "SANTA PARADE[nl]QUEEN ST[nl]PLAN AHEAD[np]SANTA PARADE[nl]QUEEN ST[nl]SUNDAY",
-        "description": "SH18 Tauhinu - Eastbound",
-        "direction": "Eastbound",
-        "identifier": "$AKL://signs/V-018-0110-E",
-        "lastUpdated": "2026-11-27T06:00:12.907+13:00",
-        "name": "SH18 Tauhinu - Eastbound",
-        "regions": [
-          {
-            "id": "2",
-            "name": "Auckland"
-          }
-        ],
-        "ways": [
-          {
-            "id": "24",
-            "name": "018"
-          }
-        ],
-        "journeys": [
-          {
-            "id": "2",
-            "name": "SH18"
-          }
-        ],
-        "legs": [
-          {
-            "id": "greenhithe-to-constellation",
-            "name": "Greenhithe to Constellation",
-            "totalLength": "6.7061100838716"
-          }
-        ],
-        "type": "vms",
-        "uniq": "Traffic-time-sign-290"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          174.731729,
-          -36.908356
-        ]
-      },
-      "properties": {
-        "featureType": "vmssign",
-        "id": 300,
-        "currentMessage": "SANTA PARADE[nl]QUEEN ST[nl]PLAN AHEAD[np]SANTA PARADE[nl]QUEEN ST[nl]SUNDAY",
-        "description": "SH20 May Rd - Northbound",
-        "direction": "Northbound",
-        "identifier": "$AKL://signs/V-020-9300-N",
-        "lastUpdated": "2026-11-28T13:16:15.293+13:00",
-        "name": "SH20 May Rd - Northbound",
-        "regions": [
-          {
-            "id": "2",
-            "name": "Auckland"
-          }
-        ],
-        "ways": [
-          {
-            "id": "53",
+            "id": "50",
             "name": "020"
           }
         ],
@@ -2273,60 +2085,13 @@
         ],
         "legs": [
           {
-            "id": "sh20a-to-sh1",
-            "name": "SH20A to SH1",
-            "totalLength": "11.21"
+            "id": "onehunga-to-waterview",
+            "name": "Onehunga to Waterview",
+            "totalLength": "9.665"
           }
         ],
         "type": "vms",
-        "uniq": "Traffic-time-sign-300"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          176.408549,
-          -37.815805
-        ]
-      },
-      "properties": {
-        "featureType": "vmssign",
-        "id": 302,
-        "currentMessage": "SH2 PUKEHINA[nl]ROADWORKS[nl]UNTIL DEC 16[nl]6:30AM - 6:30PM[np]SH2 PUKEHINA[nl]ROADWORKS[nl]UNTIL DEC 16[nl]MON - FRI",
-        "description": "SH33 Paengaroa - Northbound",
-        "direction": "Northbound",
-        "identifier": "$AKL://signs/V-033-0010-N",
-        "lastUpdated": "2026-11-27T18:30:13.913+13:00",
-        "name": "SH33 Paengaroa - Northbound",
-        "regions": [
-          {
-            "id": "4",
-            "name": "Bay Of Plenty"
-          }
-        ],
-        "ways": [
-          {
-            "id": "409",
-            "name": "033"
-          }
-        ],
-        "journeys": [
-          {
-            "id": "46",
-            "name": "SH33"
-          }
-        ],
-        "legs": [
-          {
-            "id": "okere-falls-to-paengaroa",
-            "name": "Okere Falls to Paengaroa",
-            "totalLength": "18.665"
-          }
-        ],
-        "type": "vms",
-        "uniq": "Traffic-time-sign-302"
+        "uniq": "Traffic-time-sign-296"
       }
     },
     {
@@ -2341,11 +2106,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 306,
-        "currentMessage": "HARBOUR BRIDGE:[nl]LANE 4 OPEN",
+        "currentMessage": "ROADWORKS:[nl]SHELLY BEACH RD[nl]OFFRAMP CLOSED",
         "description": "Onewa Rd - Eastbound",
         "direction": "Eastbound",
         "identifier": "$AKL://signs/V-999-0400-N",
-        "lastUpdated": "2026-11-28T15:40:45.507+13:00",
+        "lastUpdated": "2026-11-29T20:23:17.843+13:00",
         "name": "Onewa Rd - Eastbound",
         "regions": [
           {
@@ -2388,11 +2153,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 315,
-        "currentMessage": "PAPAKURA - DRURY[nl]NEW ROAD LAYOUT[nl]FROM THU 3 DEC[np]PAPAKURA - DRURY[nl]NEW ROAD LAYOUT[nl]SOUTHBOUND",
+        "currentMessage": "ROADWORKS AHEAD:[nl]TAKE EXTRA CARE",
         "description": "SH1 - SCI - Alfriston Rd (S) VMS",
         "direction": "Southbound",
         "identifier": "$AKL://signs/V-001-6050-S",
-        "lastUpdated": "2026-11-27T15:56:14.140+13:00",
+        "lastUpdated": "2026-11-30T04:18:17.547+13:00",
         "name": "SH1 - SCI - Alfriston Rd (S) VMS",
         "regions": [
           {
@@ -2428,6 +2193,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          174.896851,
+          -37.005371
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 317,
+        "currentMessage": "ROADWORKS AHEAD:[nl]TAKE EXTRA CARE",
+        "description": "SH1 - SCI - Manukau (S) VMS",
+        "direction": "Southbound",
+        "identifier": "$AKL://signs/V-001-5940-S",
+        "lastUpdated": "2026-11-30T04:02:17.923+13:00",
+        "name": "SH1 - SCI - Manukau (S) VMS",
+        "regions": [
+          {
+            "id": "2",
+            "name": "Auckland"
+          }
+        ],
+        "ways": [
+          {
+            "id": "1272",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "3",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "redoubt-rd-to-papakura",
+            "name": "Redoubt Rd to Papakura",
+            "totalLength": "10.043383431619"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-317"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           174.919335,
           -37.053941
         ]
@@ -2435,11 +2247,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 318,
-        "currentMessage": "PAPAKURA - DRURY[nl]NEW ROAD LAYOUT[nl]FROM THU 3 DEC[np]PAPAKURA - DRURY[nl]NEW ROAD LAYOUT[nl]SOUTHBOUND",
+        "currentMessage": "ROADWORKS AHEAD:[nl]TAKE EXTRA CARE",
         "description": "SH1 - SCI - Morewa (S) VMS",
         "direction": "Southbound",
         "identifier": "$AKL://signs/V-001-6180-S",
-        "lastUpdated": "2026-11-27T15:56:14.140+13:00",
+        "lastUpdated": "2026-11-30T04:18:17.547+13:00",
         "name": "SH1 - SCI - Morewa (S) VMS",
         "regions": [
           {
@@ -2475,6 +2287,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          174.7166673,
+          -36.73360693
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 327,
+        "currentMessage": "ROADWORKS:[nl]AFTER OTEHA VALLEY[nl]TAKE EXTRA CARE",
+        "description": "SH1 Greville - Northbound",
+        "direction": "Northbound",
+        "identifier": "$AKL://signs/V-001-4365-N",
+        "lastUpdated": "2026-11-29T18:48:17.873+13:00",
+        "name": "SH1 Greville - Northbound",
+        "regions": [
+          {
+            "id": "2",
+            "name": "Auckland"
+          }
+        ],
+        "ways": [
+          {
+            "id": "36",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "3",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "oteha-to-silverdale",
+            "name": "Oteha to Silverdale",
+            "totalLength": "4.304666510308"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-327"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           175.207722,
           -37.72175
         ]
@@ -2486,7 +2345,7 @@
         "description": "SH1C Waikato Exp - Southbound",
         "direction": "Southbound",
         "identifier": "$AKL://signs/TER02",
-        "lastUpdated": "2026-11-29T04:24:16.697+13:00",
+        "lastUpdated": "2026-11-30T03:56:47.967+13:00",
         "name": "SH1C Waikato Exp - Southbound",
         "regions": [
           {
@@ -2580,7 +2439,7 @@
         "description": null,
         "direction": "Southbound",
         "identifier": "$WLG://signs/MAC01",
-        "lastUpdated": "2026-11-27T04:22:12.340+13:00",
+        "lastUpdated": "2026-11-29T14:15:46.567+13:00",
         "name": "Mackays (S) VMS",
         "regions": [
           {
@@ -2627,7 +2486,7 @@
         "description": null,
         "direction": "Southbound",
         "identifier": "$WLG://signs/PAE01",
-        "lastUpdated": "2026-11-29T01:51:16.490+13:00",
+        "lastUpdated": "2026-11-29T14:15:46.567+13:00",
         "name": "Paekakariki (S) VMS",
         "regions": [
           {
@@ -2670,11 +2529,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 384,
-        "currentMessage": "PAUATAHANUI[nl]OFFRAMP CLOSING[nl]FROM TUE 1 DEC[nl]PLAN AHEAD",
+        "currentMessage": "SH58 PAUATAHANUI[nl]TO HAYWARDS[nl]ROAD CLOSING[nl]6-10 DEC NIGHTS[np]SH58 PAUATAHANUI[nl]TO HAYWARDS[nl]ROAD CLOSING[nl]9PM TO 4AM",
         "description": null,
         "direction": "Southbound",
         "identifier": "$WLG://signs/FLI01",
-        "lastUpdated": "2026-11-26T17:00:42.987+13:00",
+        "lastUpdated": "2026-11-29T10:00:16.563+13:00",
         "name": "Flighty's (S) VMS",
         "regions": [
           {
@@ -2703,6 +2562,147 @@
         ],
         "type": "vms",
         "uniq": "Traffic-time-sign-384"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.906255,
+          -41.12456
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 386,
+        "currentMessage": "SH58[nl]PAUATAHANUI[nl]TO HAYWARDS[np]CLOSING[nl]6-10 DEC[nl]9PM TO 4AM",
+        "description": null,
+        "direction": "Northbound",
+        "identifier": "$WLG://signs/WTG01",
+        "lastUpdated": "2026-11-29T10:00:16.563+13:00",
+        "name": "Waitangirua (N) VMS",
+        "regions": [
+          {
+            "id": "9",
+            "name": "Wellington"
+          }
+        ],
+        "ways": [
+          {
+            "id": "1243",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "10",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "pauatahanui-sh58-to-waitangirua",
+            "name": "Pauatahanui (SH58) to Waitangirua",
+            "totalLength": "2.6574330710266"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-386"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.83196126,
+          -41.16947729
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 390,
+        "currentMessage": "SH58[nl]PAUATAHANUI[nl]TO HAYWARDS[np]CLOSING[nl]6-10 DEC[nl]9PM TO 4AM",
+        "description": null,
+        "direction": "Northbound",
+        "identifier": "$WLG://signs/LIN01",
+        "lastUpdated": "2026-11-29T10:00:16.563+13:00",
+        "name": "SH1 Linden (N) VMS",
+        "regions": [
+          {
+            "id": "9",
+            "name": "Wellington"
+          }
+        ],
+        "ways": [
+          {
+            "id": "1241",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "10",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "keneperu-interchange-to-tawa",
+            "name": "Keneperu Interchange to Tawa",
+            "totalLength": "3.4135878466787"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-390"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.91742,
+          -41.110568
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 392,
+        "currentMessage": "SH58 PAUATAHANUI[nl]TO HAYWARDS[nl]ROAD CLOSING[np]6-10 DEC[nl]9PM TO 4AM",
+        "description": null,
+        "direction": "Eastbound",
+        "identifier": "$WLG://signs/LNF01",
+        "lastUpdated": "2026-11-29T10:00:16.563+13:00",
+        "name": "Lanes Flat (E) VMS",
+        "regions": [
+          {
+            "id": "9",
+            "name": "Wellington"
+          }
+        ],
+        "ways": [
+          {
+            "id": "1237",
+            "name": "058"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "12",
+            "name": "SH58"
+          }
+        ],
+        "legs": [
+          {
+            "id": "pauatahanui-to-paremata-sh59",
+            "name": "Pauatahanui to Paremata (SH59)",
+            "totalLength": "5.535"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-392"
       }
     },
     {
@@ -2894,5 +2894,5 @@
       }
     }
   ],
-  "lastUpdated": 1795880406
+  "lastUpdated": 1795966806
 }
