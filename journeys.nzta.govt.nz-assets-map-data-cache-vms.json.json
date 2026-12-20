@@ -17,7 +17,7 @@
         "description": "SH59 Acheron T2 - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/ACHERON",
-        "lastUpdated": "2026-12-19T14:00:22.770+13:00",
+        "lastUpdated": "2026-12-20T17:30:23.517+13:00",
         "name": "SH59 Acheron T2 - Southbound",
         "regions": [
           {
@@ -53,19 +53,19 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          175.318848,
-          -41.115936
+          174.773682,
+          -41.297177
         ]
       },
       "properties": {
         "featureType": "vmssign",
-        "id": 42,
-        "currentMessage": "REMUTAKA HILL[nl]WIND GUSTS[nl]TAKE EXTRA CARE",
-        "description": "SH2 Featherston - Southbound",
-        "direction": "Southbound",
-        "identifier": "$WLG://signs/FTH01",
-        "lastUpdated": "2026-12-20T01:15:23.487+13:00",
-        "name": "SH2 Featherston - Southbound",
+        "id": 5,
+        "currentMessage": "TERRACE[nl]TUNNEL[nl]CLOSED[np]USE ALT[nl]ROUTE",
+        "description": "SH1 Arthur Street - Northbound",
+        "direction": "Northbound",
+        "identifier": "$WLG://signs/ART01",
+        "lastUpdated": "2026-12-20T21:03:55.190+13:00",
+        "name": "SH1 Arthur Street - Northbound",
         "regions": [
           {
             "id": "9",
@@ -74,25 +74,119 @@
         ],
         "ways": [
           {
-            "id": "73",
-            "name": "002"
+            "id": "106",
+            "name": "01N"
           }
         ],
         "journeys": [
           {
-            "id": "9",
-            "name": "SH2"
+            "id": "10",
+            "name": "SH1"
           }
         ],
         "legs": [
           {
-            "id": "featherston-to-upper-hutt",
-            "name": "Featherston to Upper Hutt",
-            "totalLength": "31.735"
+            "id": "evans-bay-to-basin-reserve",
+            "name": "Evans Bay to Basin Reserve",
+            "totalLength": "3.745"
           }
         ],
         "type": "vms",
-        "uniq": "Traffic-time-sign-42"
+        "uniq": "Traffic-time-sign-5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.800395,
+          -41.315212
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 31,
+        "currentMessage": "SH1 NORTHBOUND[nl]FROM VICTORIA ST[nl]ROAD CLOSED[nl]USE ALT ROUTE",
+        "description": "SH1 Cobham Drive - Westbound",
+        "direction": "Westbound",
+        "identifier": "$WLG://signs/COBHAM",
+        "lastUpdated": "2026-12-20T21:14:25.257+13:00",
+        "name": "SH1 Cobham Drive - Westbound",
+        "regions": [
+          {
+            "id": "9",
+            "name": "Wellington"
+          }
+        ],
+        "ways": [
+          {
+            "id": "108",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "10",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "wellington-airport-to-evans-bay",
+            "name": "Wellington Airport to Evans Bay",
+            "totalLength": "2.61"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-31"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.814911,
+          -41.245728
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 39,
+        "currentMessage": "SH1[nl]ROADWORKS[nl]TAKE EXTRA CARE[np]SH1[nl]ROADWORKS[nl]LANES CLOSED",
+        "description": "SH1 Nauranga Gorge Flyover - Southbound",
+        "direction": "Southbound",
+        "identifier": "$WLG://signs/FLYOVR-SB",
+        "lastUpdated": "2026-12-21T00:02:55.277+13:00",
+        "name": "SH1 Nauranga Gorge Flyover - Southbound",
+        "regions": [
+          {
+            "id": "9",
+            "name": "Wellington"
+          }
+        ],
+        "ways": [
+          {
+            "id": "1229",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "10",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "tawa-to-ngauranga",
+            "name": "Tawa to Ngauranga",
+            "totalLength": "8.31"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-39"
       }
     },
     {
@@ -154,11 +248,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 52,
-        "currentMessage": "SH58 HAYWARDS[nl]CRASH[np]SH58 HAYWARDS[nl]TAKE EXTRA CARE",
+        "currentMessage": "SH58 JUDGEFORD[nl]ROADWORKS[np]SH58 JUDGEFORD[nl]STOP ON REQUEST",
         "description": "SH58 Haywards - Westbound",
         "direction": "Westbound",
         "identifier": "$WLG://signs/HAY02",
-        "lastUpdated": "2026-12-20T00:39:54.090+13:00",
+        "lastUpdated": "2026-12-20T20:58:54.657+13:00",
         "name": "SH58 Haywards - Westbound",
         "regions": [
           {
@@ -201,11 +295,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 58,
-        "currentMessage": "TOTAL FIRE BAN[nl]IN PLACE",
+        "currentMessage": "SH2[nl]STRONG WINDS[np]SH2[nl]TAKE EXTRA CARE",
         "description": "SH2 Hastings - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/HSG01",
-        "lastUpdated": "2026-12-19T18:00:22.703+13:00",
+        "lastUpdated": "2026-12-20T22:39:24.603+13:00",
         "name": "SH2 Hastings - Southbound",
         "regions": [
           {
@@ -252,7 +346,7 @@
         "description": "SH59 James Street T2 - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/JAMESST",
-        "lastUpdated": "2026-12-19T14:00:22.770+13:00",
+        "lastUpdated": "2026-12-20T17:35:23.430+13:00",
         "name": "SH59 James Street T2 - Southbound",
         "regions": [
           {
@@ -295,11 +389,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 75,
-        "currentMessage": "SH1 FROM VICTORIA[nl]STREET CLOSING[nl]SUN&MON NIGHTS[np]SH1 FROM VICTORIA[nl]STREET CLOSING[nl]9PM-5:30AM",
+        "currentMessage": "TERRACE TUNNEL[nl]CLOSED[nl]FOLLOW DETOUR",
         "description": "SH1 Karo Drive - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/KARO-NB",
-        "lastUpdated": "2026-12-19T15:29:52.637+13:00",
+        "lastUpdated": "2026-12-20T22:23:25.247+13:00",
         "name": "SH1 Karo Drive - Northbound",
         "regions": [
           {
@@ -335,6 +429,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          175.245132,
+          -40.667911
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 81,
+        "currentMessage": "SH1 BEFORE OTAKI[nl]FALLEN TREE[nl]TAKE EXTRA CARE",
+        "description": "SH1 Ohau - Southbound",
+        "direction": "Southbound",
+        "identifier": "$WLG://signs/KIM01",
+        "lastUpdated": "2026-12-21T01:33:54.643+13:00",
+        "name": "SH1 Ohau - Southbound",
+        "regions": [
+          {
+            "id": "8",
+            "name": "Manawatu-Whanganui"
+          }
+        ],
+        "ways": [
+          {
+            "id": "643",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "67",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "levin-to-otaki",
+            "name": "Levin to Otaki",
+            "totalLength": "11.14"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-81"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           174.791517,
           -41.260637
         ]
@@ -346,7 +487,7 @@
         "description": "SH1 Kaiwharawhara - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/KWHARA-SB",
-        "lastUpdated": "2026-12-19T00:15:52.717+13:00",
+        "lastUpdated": "2026-12-20T21:24:25.163+13:00",
         "name": "SH1 Kaiwharawhara - Southbound",
         "regions": [
           {
@@ -389,11 +530,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 91,
-        "currentMessage": "SH58 HAYWARDS[nl]CRASH[nl]TAKE EXTRA CARE",
+        "currentMessage": "SH58 JUDGEFORD[nl]ROADWORKS[nl]STOP ON REQUEST",
         "description": "SH2 Liverton - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/LIV01",
-        "lastUpdated": "2026-12-20T00:39:54.090+13:00",
+        "lastUpdated": "2026-12-20T20:58:54.657+13:00",
         "name": "SH2 Liverton - Northbound",
         "regions": [
           {
@@ -440,7 +581,7 @@
         "description": "SH59 Marina T2 - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/MARINA",
-        "lastUpdated": "2026-12-19T14:00:52.757+13:00",
+        "lastUpdated": "2026-12-20T14:00:54.043+13:00",
         "name": "SH59 Marina T2 - Northbound",
         "regions": [
           {
@@ -483,11 +624,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 113,
-        "currentMessage": "SH58 HAYWARDS[nl]CRASH[np]SH58 HAYWARDS[nl]TAKE EXTRA CARE",
+        "currentMessage": "SH58 JUDGEFORD[nl]ROADWORKS[np]SH58 JUDGEFORD[nl]STOP ON REQUEST",
         "description": "SH2 Manor Park - Southwest",
         "direction": "Southwest",
         "identifier": "$WLG://signs/MPK01",
-        "lastUpdated": "2026-12-20T00:39:54.090+13:00",
+        "lastUpdated": "2026-12-20T20:58:54.657+13:00",
         "name": "SH2 Manor Park - Southwest",
         "regions": [
           {
@@ -523,19 +664,66 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          175.200101,
-          -41.078638
+          177.911517,
+          -38.67136
         ]
       },
       "properties": {
         "featureType": "vmssign",
-        "id": 152,
-        "currentMessage": "REMUTAKA HILL[nl]WIND GUSTS[np]REMUTAKA HILL[nl]TAKE EXTRA CARE",
-        "description": "SH2 Remutaka Hill - Northbound",
-        "direction": "Northbound",
-        "identifier": "$WLG://signs/RIH01",
-        "lastUpdated": "2026-12-20T01:15:23.487+13:00",
-        "name": "SH2 Remutaka Hill - Northbound",
+        "id": 116,
+        "currentMessage": "SH38 RANGIAHUA[nl]FIRE[np]SH38 RANGIAHUA[nl]ROAD CLOSED",
+        "description": "SH2 Manutuke - Southbound",
+        "direction": "Southbound",
+        "identifier": "$WLG://signs/MTK01",
+        "lastUpdated": "2026-12-20T21:27:25.270+13:00",
+        "name": "SH2 Manutuke - Southbound",
+        "regions": [
+          {
+            "id": "5",
+            "name": "Gisborne"
+          }
+        ],
+        "ways": [
+          {
+            "id": "455",
+            "name": "002"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "53",
+            "name": "SH2"
+          }
+        ],
+        "legs": [
+          {
+            "id": "hexton-to-muriwai",
+            "name": "Hexton to Muriwai",
+            "totalLength": "18.073"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-116"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.815248,
+          -41.246846
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 118,
+        "currentMessage": "ROADWORKS AHEAD[nl]USE LEFT LANES[np]ROADWORKS AHEAD[nl]TAKE EXTRA CARE",
+        "description": "SH1 Ngauranga - Southbound",
+        "direction": "Southbound",
+        "identifier": "$WLG://signs/NGRNGA-SB",
+        "lastUpdated": "2026-12-21T00:02:55.277+13:00",
+        "name": "SH1 Ngauranga - Southbound",
         "regions": [
           {
             "id": "9",
@@ -544,7 +732,7 @@
         ],
         "ways": [
           {
-            "id": "73",
+            "id": "81",
             "name": "002"
           }
         ],
@@ -556,13 +744,13 @@
         ],
         "legs": [
           {
-            "id": "featherston-to-upper-hutt",
-            "name": "Featherston to Upper Hutt",
-            "totalLength": "31.735"
+            "id": "petone-to-nauranga",
+            "name": "Petone to Nauranga",
+            "totalLength": "4.1050839830144"
           }
         ],
         "type": "vms",
-        "uniq": "Traffic-time-sign-152"
+        "uniq": "Traffic-time-sign-118"
       }
     },
     {
@@ -577,11 +765,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 163,
-        "currentMessage": "SH1 NORTHBOUND[nl]ROAD CLOSING[np]SUN&MON NIGHTS[nl]9PM-5:30AM",
+        "currentMessage": "SH1 FROM[nl]VICTORIA ST[np]ROAD CLOSED[nl]USE ALT ROUTE",
         "description": "SH1 Sussex St - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/SUSSEX-NB",
-        "lastUpdated": "2026-12-18T18:30:51.350+13:00",
+        "lastUpdated": "2026-12-20T21:14:25.257+13:00",
         "name": "SH1 Sussex St - Northbound",
         "regions": [
           {
@@ -624,11 +812,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 165,
-        "currentMessage": "TOTAL FIRE BAN[nl]IN PLACE",
+        "currentMessage": "SH2 & SH50[nl]STRONG WINDS[np]SH2 & SH50[nl]TAKE EXTRA CARE",
         "description": "SH2 Takapau - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/TAK01",
-        "lastUpdated": "2026-12-19T18:00:22.703+13:00",
+        "lastUpdated": "2026-12-20T22:39:24.603+13:00",
         "name": "SH2 Takapau - Northbound",
         "regions": [
           {
@@ -664,6 +852,194 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          174.772441,
+          -41.294627
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 182,
+        "currentMessage": "TERRACE[nl]TUNNEL[nl]CLOSED[np]USE ALT[nl]ROUTE",
+        "description": "SH1 Victoria St - Southbound",
+        "direction": "Southbound",
+        "identifier": "$WLG://signs/VIC01",
+        "lastUpdated": "2026-12-20T21:03:55.190+13:00",
+        "name": "SH1 Victoria St - Southbound",
+        "regions": [
+          {
+            "id": "9",
+            "name": "Wellington"
+          }
+        ],
+        "ways": [
+          {
+            "id": "105",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "10",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "basin-reserve-to-evans-bay",
+            "name": "Basin Reserve to Evans Bay",
+            "totalLength": "3.64"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-182"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.824175,
+          -41.241241
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 188,
+        "currentMessage": "ROADWORKS[nl]INTERCHANGE[nl]LANES CLOSED",
+        "description": "SH2 Weigh Station - Southbound",
+        "direction": "Southbound",
+        "identifier": "$WLG://signs/WGHSTN-SB",
+        "lastUpdated": "2026-12-21T00:02:55.277+13:00",
+        "name": "SH2 Weigh Station - Southbound",
+        "regions": [
+          {
+            "id": "9",
+            "name": "Wellington"
+          }
+        ],
+        "ways": [
+          {
+            "id": "81",
+            "name": "002"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "9",
+            "name": "SH2"
+          }
+        ],
+        "legs": [
+          {
+            "id": "petone-to-nauranga",
+            "name": "Petone to Nauranga",
+            "totalLength": "4.1050839830144"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-188"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.856434,
+          -41.118106
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 190,
+        "currentMessage": "SH59 PUKERUA BAY[nl]ROADWORKS[nl]STOP ON REQUEST",
+        "description": "SH59 Whitford Brown - Northbound",
+        "direction": "Northbound",
+        "identifier": "$WLG://signs/WHB01",
+        "lastUpdated": "2026-12-20T19:54:55.143+13:00",
+        "name": "SH59 Whitford Brown - Northbound",
+        "regions": [
+          {
+            "id": "9",
+            "name": "Wellington"
+          }
+        ],
+        "ways": [
+          {
+            "id": "1227",
+            "name": "059"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "341",
+            "name": "SH59"
+          }
+        ],
+        "legs": [
+          {
+            "id": "paremata-to-keneperu-interchange",
+            "name": "Paremata to Keneperu Interchange",
+            "totalLength": "6.538"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-190"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.67936,
+          -36.533279
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 225,
+        "currentMessage": "MOTORWAY CLOSED[nl]SILVERDALE-OTEHA",
+        "description": "SH1 Johnstones Hill Tunnel Portal - Southbound",
+        "direction": "Southbound",
+        "identifier": "$AKL://signs/JHT102",
+        "lastUpdated": "2026-12-20T21:02:25.170+13:00",
+        "name": "SH1 Johnstones Hill Tunnel Portal - Southbound",
+        "regions": [
+          {
+            "id": "2",
+            "name": "Auckland"
+          }
+        ],
+        "ways": [
+          {
+            "id": "31",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "3",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "warkworth-to-hibiscus-coast-hw",
+            "name": "Warkworth to Hibiscus Coast HW",
+            "totalLength": "11.365"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-225"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           174.760064,
           -36.805015
         ]
@@ -671,11 +1047,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 262,
-        "currentMessage": "HARBOUR BRIDGE:[nl]LANE 4 OPEN",
+        "currentMessage": "HARBOUR BRIDGE:[nl]LANE 4 CLOSED",
         "description": "SH1 Esmonde Rd - Southbound",
         "direction": "Southbound",
         "identifier": "$AKL://signs/V-001-0490-S",
-        "lastUpdated": "2026-12-18T17:54:51.310+13:00",
+        "lastUpdated": "2026-12-20T19:17:25.133+13:00",
         "name": "SH1 Esmonde Rd - Southbound",
         "regions": [
           {
@@ -718,11 +1094,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 263,
-        "currentMessage": "HARBOUR BRIDGE:[nl]LANE 4 OPEN",
+        "currentMessage": "ROADWORKS:[nl]HARBOUR BRIDGE[nl]USE RIGHT LANES",
         "description": "SH1 Fanshawe St - Northbound",
         "direction": "Northbound",
         "identifier": "$AKL://signs/V-001-0500-N",
-        "lastUpdated": "2026-12-18T19:38:52.700+13:00",
+        "lastUpdated": "2026-12-20T21:28:24.627+13:00",
         "name": "SH1 Fanshawe St - Northbound",
         "regions": [
           {
@@ -758,6 +1134,288 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          174.753028,
+          -36.849201
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 264,
+        "currentMessage": "ROADWORKS:[nl]HARBOUR BRIDGE[nl]USE RIGHT LANES",
+        "description": "SH1 Victoria Park Tunnel - Northbound",
+        "direction": "Northbound",
+        "identifier": "$AKL://signs/V-001-0501-N",
+        "lastUpdated": "2026-12-20T21:29:24.623+13:00",
+        "name": "SH1 Victoria Park Tunnel - Northbound",
+        "regions": [
+          {
+            "id": "2",
+            "name": "Auckland"
+          }
+        ],
+        "ways": [
+          {
+            "id": "42",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "3",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "hobson-st-to-ahb",
+            "name": "Hobson St to AHB",
+            "totalLength": "4.5523160349539"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-264"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.827556,
+          -36.915417
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 268,
+        "currentMessage": "INCIDENT:[nl]LANE BLOCKED AFTER[nl]GREEN LANE EAST",
+        "description": "SH1 Ellerslie - Northbound",
+        "direction": "Northbound",
+        "identifier": "$AKL://signs/V-001-0530-N",
+        "lastUpdated": "2026-12-21T00:03:25.307+13:00",
+        "name": "SH1 Ellerslie - Northbound",
+        "regions": [
+          {
+            "id": "2",
+            "name": "Auckland"
+          }
+        ],
+        "ways": [
+          {
+            "id": "44",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "3",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "redoubt-rd-to-hobson-st",
+            "name": "Redoubt Rd to Hobson St",
+            "totalLength": "20.283491539539"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-268"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.738182,
+          -36.868622
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 283,
+        "currentMessage": "INCIDENT:[nl]LANE BLOCKED[nl]AFTER GT NORTH RD",
+        "description": "SH16 St Lukes Rd - Westbound",
+        "direction": "Westbound",
+        "identifier": "$AKL://signs/V-016-0010-W",
+        "lastUpdated": "2026-12-21T01:29:25.190+13:00",
+        "name": "SH16 St Lukes Rd - Westbound",
+        "regions": [
+          {
+            "id": "2",
+            "name": "Auckland"
+          }
+        ],
+        "ways": [
+          {
+            "id": "7",
+            "name": "016"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "1",
+            "name": "SH16"
+          }
+        ],
+        "legs": [
+          {
+            "id": "newton-to-st-lukes",
+            "name": "Newton to St Lukes",
+            "totalLength": "2.8502260752686"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-283"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.720058,
+          -36.868878
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 286,
+        "currentMessage": "SH16 WESTBOUND:[nl]LEFT LANE BLOCKED[nl]AFTER GT NORTH RD",
+        "description": "SH16 Chamberlain Park - Westbound",
+        "direction": "Westbound",
+        "identifier": "$AKL://signs/V-016-0180-W",
+        "lastUpdated": "2026-12-21T01:28:55.177+13:00",
+        "name": "SH16 Chamberlain Park - Westbound",
+        "regions": [
+          {
+            "id": "2",
+            "name": "Auckland"
+          }
+        ],
+        "ways": [
+          {
+            "id": "11",
+            "name": "016"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "1",
+            "name": "SH16"
+          }
+        ],
+        "legs": [
+          {
+            "id": "great-north-to-rosebank",
+            "name": "Great North to Rosebank",
+            "totalLength": "8.555"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-286"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.767578,
+          -36.921849
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 292,
+        "currentMessage": "SH16 NORTHBOUND:[nl]LANE BLOCKED[nl]AFTER GT NORTH RD",
+        "description": "SH20 Beachcroft Ave - Northbound",
+        "direction": "Northbound",
+        "identifier": "$AKL://signs/V-020-0470-N",
+        "lastUpdated": "2026-12-21T01:28:55.177+13:00",
+        "name": "SH20 Beachcroft Ave - Northbound",
+        "regions": [
+          {
+            "id": "2",
+            "name": "Auckland"
+          }
+        ],
+        "ways": [
+          {
+            "id": "53",
+            "name": "020"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "4",
+            "name": "SH20"
+          }
+        ],
+        "legs": [
+          {
+            "id": "sh20a-to-sh1",
+            "name": "SH20A to SH1",
+            "totalLength": "11.21"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-292"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.711078,
+          -36.898506
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 299,
+        "currentMessage": "SH16 NORTHBOUND:[nl]LEFT LANE BLOCKED[nl]AFTER GT NORTH RD",
+        "description": "SH20 Waterview Portal  - Northbound",
+        "direction": "Northbound",
+        "identifier": "$AKL://signs/V-020-9220-N",
+        "lastUpdated": "2026-12-21T01:28:55.177+13:00",
+        "name": "SH20 Waterview Portal  - Northbound",
+        "regions": [
+          {
+            "id": "2",
+            "name": "Auckland"
+          }
+        ],
+        "ways": [
+          {
+            "id": "53",
+            "name": "020"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "4",
+            "name": "SH20"
+          }
+        ],
+        "legs": [
+          {
+            "id": "sh20a-to-sh1",
+            "name": "SH20A to SH1",
+            "totalLength": "11.21"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-299"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           174.749592,
           -36.812197
         ]
@@ -765,11 +1423,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 306,
-        "currentMessage": "HARBOUR BRIDGE:[nl]LANE 4 OPEN",
+        "currentMessage": "HARBOUR BRIDGE:[nl]LANE 4 CLOSED",
         "description": "Onewa Rd - Eastbound",
         "direction": "Eastbound",
         "identifier": "$AKL://signs/V-999-0400-N",
-        "lastUpdated": "2026-12-18T17:54:51.310+13:00",
+        "lastUpdated": "2026-12-20T19:17:25.133+13:00",
         "name": "Onewa Rd - Eastbound",
         "regions": [
           {
@@ -805,6 +1463,241 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          174.66949,
+          -36.516154
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 320,
+        "currentMessage": "SH1 SOUTHBOUND:[nl]MOTORWAY CLOSED[nl]SILVERDALE-OTEHA",
+        "description": "Old SH1 Puhoi Rd - Southbound",
+        "direction": "Southbound",
+        "identifier": "$AKL://signs/V-001-3383-S",
+        "lastUpdated": "2026-12-20T21:01:55.243+13:00",
+        "name": "Old SH1 Puhoi Rd - Southbound",
+        "regions": [
+          {
+            "id": "2",
+            "name": "Auckland"
+          }
+        ],
+        "ways": [
+          {
+            "id": "29",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "3",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "wellsford-to-warkworth",
+            "name": "Wellsford to Warkworth",
+            "totalLength": "35.75"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-320"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.675187,
+          -36.521453
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 323,
+        "currentMessage": "SH1 SOUTHBOUND:[nl]MOTORWAY CLOSED[nl]SILVERDALE-OTEHA",
+        "description": "Old SH1 Rest Area - Northbound",
+        "direction": "Northbound",
+        "identifier": "$AKL://signs/V-001-3425-N",
+        "lastUpdated": "2026-12-20T21:01:55.243+13:00",
+        "name": "Old SH1 Rest Area - Northbound",
+        "regions": [
+          {
+            "id": "2",
+            "name": "Auckland"
+          }
+        ],
+        "ways": [
+          {
+            "id": "29",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "3",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "wellsford-to-warkworth",
+            "name": "Wellsford to Warkworth",
+            "totalLength": "35.75"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-323"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.641490047154,
+          -36.3864888681199
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 330,
+        "currentMessage": "ROADWORKS:[nl]MOTORWAY CLOSED[nl]SILVERDALE-OTEHA",
+        "description": "SH1 Kaipara Flats Rd - Southbound",
+        "direction": "Southbound",
+        "identifier": "$AKL://signs/V-001-2760-S",
+        "lastUpdated": "2026-12-20T21:01:55.243+13:00",
+        "name": "SH1 Kaipara Flats Rd - Southbound",
+        "regions": [
+          {
+            "id": "2",
+            "name": "Auckland"
+          }
+        ],
+        "ways": [
+          {
+            "id": "29",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "3",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "wellsford-to-warkworth",
+            "name": "Wellsford to Warkworth",
+            "totalLength": "35.75"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-330"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.645699133501,
+          -36.38942020608
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 331,
+        "currentMessage": "ROADWORKS:[nl]MOTORWAY CLOSED[nl]SILVERDALE-OTEHA",
+        "description": "Old SH1 Matakana Link Road - Northbound",
+        "direction": "Northbound",
+        "identifier": "$AKL://signs/V-001-2800-N",
+        "lastUpdated": "2026-12-20T21:01:55.243+13:00",
+        "name": "Old SH1 Matakana Link Road - Northbound",
+        "regions": [
+          {
+            "id": "2",
+            "name": "Auckland"
+          }
+        ],
+        "ways": [
+          {
+            "id": "29",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "3",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "wellsford-to-warkworth",
+            "name": "Wellsford to Warkworth",
+            "totalLength": "35.75"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-331"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          175.767689,
+          -40.308298
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 373,
+        "currentMessage": "SH2[nl]STRONG WINDS[nl]TAKE EXTRA CARE",
+        "description": "Nutcracker Farm (E) VMS",
+        "direction": "Eastbound",
+        "identifier": "$WLG://signs/NCF01",
+        "lastUpdated": "2026-12-20T22:39:24.603+13:00",
+        "name": "Nutcracker Farm (E) VMS",
+        "regions": [
+          {
+            "id": "8",
+            "name": "Manawatu-Whanganui"
+          }
+        ],
+        "ways": [
+          {
+            "id": "609",
+            "name": "003"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "65",
+            "name": "SH3"
+          }
+        ],
+        "legs": [
+          {
+            "id": "aokautere-to-manawatu-wanganui",
+            "name": "Aokautere to Manawatu-Wanganui",
+            "totalLength": "2.723"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-373"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           174.930806,
           -41.100274
         ]
@@ -812,11 +1705,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 384,
-        "currentMessage": "SH58 HAYWARDS[nl]CRASH[nl]STOP ON REQUEST[nl]EXPECT DELAYS",
+        "currentMessage": "SH58 JUDGEFORD[nl]ROADWORKS[nl]STOP ON REQUEST",
         "description": null,
         "direction": "Southbound",
         "identifier": "$WLG://signs/FLI01",
-        "lastUpdated": "2026-12-20T01:21:53.503+13:00",
+        "lastUpdated": "2026-12-20T20:58:54.657+13:00",
         "name": "Flighty's (S) VMS",
         "regions": [
           {
@@ -859,11 +1752,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 386,
-        "currentMessage": "SH58 HAYWARDS[nl]CRASH[nl]STOP ON REQUEST[np]SH58 HAYWARDS[nl]CRASH[nl]EXPECT DELAYS",
+        "currentMessage": "SH58 JUDGEFORD[nl]ROADWORKS[nl]STOP ON REQUEST",
         "description": null,
         "direction": "Northbound",
         "identifier": "$WLG://signs/WTG01",
-        "lastUpdated": "2026-12-20T01:21:53.503+13:00",
+        "lastUpdated": "2026-12-20T20:58:54.657+13:00",
         "name": "Waitangirua (N) VMS",
         "regions": [
           {
@@ -899,6 +1792,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          174.988388,
+          -40.955824
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 391,
+        "currentMessage": "SH59 PUKERUA BAY[nl]ROADWORKS[nl]STOP ON REQUEST",
+        "description": null,
+        "direction": "Southbound",
+        "identifier": "$WLG://signs/WTF02",
+        "lastUpdated": "2026-12-20T19:54:55.143+13:00",
+        "name": "Waterfall Rd (S) VMS",
+        "regions": [
+          {
+            "id": "9",
+            "name": "Wellington"
+          }
+        ],
+        "ways": [
+          {
+            "id": "1213",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "10",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "paraparaumu-to-mckays-crossing",
+            "name": "Paraparaumu to McKays Crossing",
+            "totalLength": "7.3418769970079"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-391"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           174.91742,
           -41.110568
         ]
@@ -906,11 +1846,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 392,
-        "currentMessage": "SH58 HAYWARDS[nl]CRASH[nl]STOP ON REQUEST[np]SH58 HAYWARDS[nl]CRASH[nl]EXPECT DELAYS",
+        "currentMessage": "SH58 JUDGEFORD[nl]ROADWORKS[nl]STOP ON REQUEST",
         "description": null,
         "direction": "Eastbound",
         "identifier": "$WLG://signs/LNF01",
-        "lastUpdated": "2026-12-20T01:21:53.503+13:00",
+        "lastUpdated": "2026-12-20T20:58:54.657+13:00",
         "name": "Lanes Flat (E) VMS",
         "regions": [
           {
@@ -957,7 +1897,7 @@
         "description": null,
         "direction": "Northeast",
         "identifier": "$WLG://signs/MCH02",
-        "lastUpdated": "2026-12-19T18:10:22.737+13:00",
+        "lastUpdated": "2026-12-20T18:10:24.287+13:00",
         "name": "Murchison (NE) VMS",
         "regions": [
           {
@@ -1000,11 +1940,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 428,
-        "currentMessage": "TOTAL FIRE BAN[nl]IN PLACE",
+        "currentMessage": "SH38 RANGIAHUA[nl]FIRE[nl]ROAD CLOSED",
         "description": null,
         "direction": "Northbound",
         "identifier": "$WLG://signs/NPR01",
-        "lastUpdated": "2026-12-19T22:03:53.520+13:00",
+        "lastUpdated": "2026-12-20T21:25:55.227+13:00",
         "name": "Napier (N) VMS",
         "regions": [
           {
@@ -1051,7 +1991,7 @@
         "description": null,
         "direction": "Southbound",
         "identifier": "$WLG://signs/WKF01",
-        "lastUpdated": "2026-12-19T18:10:22.737+13:00",
+        "lastUpdated": "2026-12-20T18:10:24.287+13:00",
         "name": "Wakefield (S) VMS",
         "regions": [
           {
@@ -1081,7 +2021,54 @@
         "type": "vms",
         "uniq": "Traffic-time-sign-437"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          174.772145,
+          -41.286589
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 456,
+        "currentMessage": "TERRACE TUNNEL[nl]ROADWORKS[nl]TAKE CARE",
+        "description": "North Portal (S) VMS_NEW",
+        "direction": "Southbound",
+        "identifier": "$WLG://signs/NTHPORTAL-SB_NEW",
+        "lastUpdated": "2026-12-20T21:14:25.257+13:00",
+        "name": "North Portal (S) VMS_NEW",
+        "regions": [
+          {
+            "id": "9",
+            "name": "Wellington"
+          }
+        ],
+        "ways": [
+          {
+            "id": "1230",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "10",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "ngauranga-to-terrace-tunnel",
+            "name": "Ngauranga to Terrace Tunnel",
+            "totalLength": "5.718"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-456"
+      }
     }
   ],
-  "lastUpdated": 1797683407
+  "lastUpdated": 1797770106
 }
