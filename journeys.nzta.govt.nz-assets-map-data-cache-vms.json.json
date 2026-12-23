@@ -17,7 +17,7 @@
         "description": "SH59 Acheron T2 - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/ACHERON",
-        "lastUpdated": "2026-12-22T09:30:25.907+13:00",
+        "lastUpdated": "2026-12-23T09:30:27.917+13:00",
         "name": "SH59 Acheron T2 - Southbound",
         "regions": [
           {
@@ -53,6 +53,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          171.568328,
+          -42.949675
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 3,
+        "currentMessage": "EXTREME FIRE[nl]DANGER[np]TOTAL FIRE[nl]BAN",
+        "description": "SH73 Arthurs Pass - Southeast",
+        "direction": "Southeast",
+        "identifier": "$WLG://signs/ARP01",
+        "lastUpdated": "2026-12-23T06:03:57.957+13:00",
+        "name": "SH73 Arthurs Pass - Southeast",
+        "regions": [
+          {
+            "id": "11",
+            "name": "Canterbury"
+          }
+        ],
+        "ways": [
+          {
+            "id": "839",
+            "name": "073"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "88",
+            "name": "SH73"
+          }
+        ],
+        "legs": [
+          {
+            "id": "lake-pearson-to-arthurs-pass",
+            "name": "Lake Pearson to Arthurs Pass",
+            "totalLength": "43.508"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-3"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           174.773682,
           -41.297177
         ]
@@ -64,7 +111,7 @@
         "description": "SH1 Arthur Street - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/ART01",
-        "lastUpdated": "2026-12-22T22:45:57.907+13:00",
+        "lastUpdated": "2026-12-24T00:29:58.527+13:00",
         "name": "SH1 Arthur Street - Northbound",
         "regions": [
           {
@@ -93,6 +140,53 @@
         ],
         "type": "vms",
         "uniq": "Traffic-time-sign-5"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.92805,
+          -43.750827
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 35,
+        "currentMessage": "EXTREME[nl]FIRE[nl]DANGER[np]TOTAL[nl]FIRE[nl]BAN",
+        "description": "SH75 Duvauchelle - Westbound",
+        "direction": "Westbound",
+        "identifier": "$WLG://signs/DUV01",
+        "lastUpdated": "2026-12-23T06:03:57.957+13:00",
+        "name": "SH75 Duvauchelle - Westbound",
+        "regions": [
+          {
+            "id": "11",
+            "name": "Canterbury"
+          }
+        ],
+        "ways": [
+          {
+            "id": "861",
+            "name": "075"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "90",
+            "name": "SH75"
+          }
+        ],
+        "legs": [
+          {
+            "id": "little-river-to-akaroa",
+            "name": "Little River to Akaroa",
+            "totalLength": "17.479765401304"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-35"
       }
     },
     {
@@ -147,6 +241,100 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          172.643755,
+          -43.404629
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 53,
+        "currentMessage": "EXTREME FIRE[nl]DANGER[np]TOTAL FIRE[nl]BAN",
+        "description": "SH1 Hellers - Southbound",
+        "direction": "Southbound",
+        "identifier": "$WLG://signs/HEL01",
+        "lastUpdated": "2026-12-23T06:03:57.957+13:00",
+        "name": "SH1 Hellers - Southbound",
+        "regions": [
+          {
+            "id": "11",
+            "name": "Canterbury"
+          }
+        ],
+        "ways": [
+          {
+            "id": "789",
+            "name": "01S"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "86",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "kaiapoi-to-clarkville",
+            "name": "Kaiapoi to Clarkville",
+            "totalLength": "4.657"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-53"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.767023,
+          -42.579654
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 56,
+        "currentMessage": "EXTREME FIRE[nl]DANGER[np]TOTAL FIRE[nl]BAN",
+        "description": "SH7 Hanmer Springs - Northbound",
+        "direction": "Northbound",
+        "identifier": "$WLG://signs/HNM01",
+        "lastUpdated": "2026-12-23T06:03:57.957+13:00",
+        "name": "SH7 Hanmer Springs - Northbound",
+        "regions": [
+          {
+            "id": "11",
+            "name": "Canterbury"
+          }
+        ],
+        "ways": [
+          {
+            "id": "749",
+            "name": "007"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "83",
+            "name": "SH7"
+          }
+        ],
+        "legs": [
+          {
+            "id": "leslie-hills-to-island-hills",
+            "name": "Leslie Hills to Island Hills",
+            "totalLength": "39.319"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-56"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           176.793372,
           -39.693743
         ]
@@ -158,7 +346,7 @@
         "description": "SH2 Hastings - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/HSG01",
-        "lastUpdated": "2026-12-22T18:00:26.507+13:00",
+        "lastUpdated": "2026-12-23T18:00:27.837+13:00",
         "name": "SH2 Hastings - Southbound",
         "regions": [
           {
@@ -205,7 +393,7 @@
         "description": "SH59 James Street T2 - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/JAMESST",
-        "lastUpdated": "2026-12-22T09:30:25.907+13:00",
+        "lastUpdated": "2026-12-23T09:30:27.917+13:00",
         "name": "SH59 James Street T2 - Southbound",
         "regions": [
           {
@@ -252,7 +440,7 @@
         "description": "SH1 Karo Drive - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/KARO-NB",
-        "lastUpdated": "2026-12-22T22:45:57.907+13:00",
+        "lastUpdated": "2026-12-24T00:29:28.463+13:00",
         "name": "SH1 Karo Drive - Northbound",
         "regions": [
           {
@@ -288,6 +476,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          169.131287,
+          -45.054504
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 76,
+        "currentMessage": "TOTAL FIRE BAN[nl]NO FIREWORKS",
+        "description": "SH6 Kawarau Gorge - Westbound",
+        "direction": "Westbound",
+        "identifier": "$WLG://signs/KAW01",
+        "lastUpdated": "2026-12-23T13:24:57.957+13:00",
+        "name": "SH6 Kawarau Gorge - Westbound",
+        "regions": [
+          {
+            "id": "13",
+            "name": "Otago"
+          }
+        ],
+        "ways": [
+          {
+            "id": "981",
+            "name": "006"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "107",
+            "name": "SH6"
+          }
+        ],
+        "legs": [
+          {
+            "id": "cromwell-to-gibbston",
+            "name": "Cromwell to Gibbston",
+            "totalLength": "36.16"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-76"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           174.869987,
           -41.102461
         ]
@@ -299,7 +534,7 @@
         "description": "SH59 Marina T2 - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/MARINA",
-        "lastUpdated": "2026-12-22T18:00:56.333+13:00",
+        "lastUpdated": "2026-12-23T18:00:57.890+13:00",
         "name": "SH59 Marina T2 - Northbound",
         "regions": [
           {
@@ -335,6 +570,100 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          172.86344,
+          -42.714531
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 114,
+        "currentMessage": "EXTREME FIRE[nl]DANGER[np]TOTAL FIRE[nl]BAN",
+        "description": "SH7 Mouse Point - Northbound",
+        "direction": "Northbound",
+        "identifier": "$WLG://signs/MSP01",
+        "lastUpdated": "2026-12-23T06:03:57.957+13:00",
+        "name": "SH7 Mouse Point - Northbound",
+        "regions": [
+          {
+            "id": "11",
+            "name": "Canterbury"
+          }
+        ],
+        "ways": [
+          {
+            "id": "747",
+            "name": "007"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "83",
+            "name": "SH7"
+          }
+        ],
+        "legs": [
+          {
+            "id": "hurunui-to-leslie-hills",
+            "name": "Hurunui to Leslie Hills",
+            "totalLength": "30.644"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-114"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.911517,
+          -38.67136
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 116,
+        "currentMessage": "TOTAL FIRE BAN[nl]IN PLACE",
+        "description": "SH2 Manutuke - Southbound",
+        "direction": "Southbound",
+        "identifier": "$WLG://signs/MTK01",
+        "lastUpdated": "2026-12-23T17:31:57.780+13:00",
+        "name": "SH2 Manutuke - Southbound",
+        "regions": [
+          {
+            "id": "5",
+            "name": "Gisborne"
+          }
+        ],
+        "ways": [
+          {
+            "id": "455",
+            "name": "002"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "53",
+            "name": "SH2"
+          }
+        ],
+        "legs": [
+          {
+            "id": "hexton-to-muriwai",
+            "name": "Hexton to Muriwai",
+            "totalLength": "18.073"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-116"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           178.073562,
           -38.682805
         ]
@@ -342,11 +671,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 125,
-        "currentMessage": "SH35 TURIHAUA[nl]TO POUAWA[nl]LOWERED SPEED[nl]LIMIT[np]SH35 TURIHAUA[nl]TO POUAWA[nl]20 DEC TO[nl]1 FEB",
+        "currentMessage": "TOTAL FIRE BAN[nl]IN PLACE",
         "description": "SH35 Okitu - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/OKI01",
-        "lastUpdated": "2026-12-21T14:57:24.700+13:00",
+        "lastUpdated": "2026-12-23T17:31:27.837+13:00",
         "name": "SH35 Okitu - Northbound",
         "regions": [
           {
@@ -382,6 +711,194 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          169.961543,
+          -44.488668
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 126,
+        "currentMessage": "TOTAL FIRE BAN[nl]NO FIREWORKS",
+        "description": "SH8 Omarama - Southbound",
+        "direction": "Southbound",
+        "identifier": "$WLG://signs/OMA01",
+        "lastUpdated": "2026-12-23T13:24:57.957+13:00",
+        "name": "SH8 Omarama - Southbound",
+        "regions": [
+          {
+            "id": "13",
+            "name": "Otago"
+          }
+        ],
+        "ways": [
+          {
+            "id": "993",
+            "name": "008"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "108",
+            "name": "SH8"
+          }
+        ],
+        "legs": [
+          {
+            "id": "omarama-to-birchwood",
+            "name": "Omarama to Birchwood",
+            "totalLength": "17.33"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-126"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.925062,
+          -38.567928
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 128,
+        "currentMessage": "TOTAL FIRE BAN[nl]IN PLACE",
+        "description": "SH2 Ormond - Northbound",
+        "direction": "Northbound",
+        "identifier": "$WLG://signs/OMD01",
+        "lastUpdated": "2026-12-23T17:32:27.927+13:00",
+        "name": "SH2 Ormond - Northbound",
+        "regions": [
+          {
+            "id": "5",
+            "name": "Gisborne"
+          }
+        ],
+        "ways": [
+          {
+            "id": "453",
+            "name": "002"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "53",
+            "name": "SH2"
+          }
+        ],
+        "legs": [
+          {
+            "id": "ormond-valley-to-hexton",
+            "name": "Ormond Valley to Hexton",
+            "totalLength": "14.036"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-128"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.360768,
+          -43.597789
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 155,
+        "currentMessage": "EXTREME FIRE[nl]DANGER[np]TOTAL FIRE[nl]BAN",
+        "description": "SH1 Rolleston - Southbound",
+        "direction": "Southbound",
+        "identifier": "$WLG://signs/ROL01",
+        "lastUpdated": "2026-12-23T06:03:57.957+13:00",
+        "name": "SH1 Rolleston - Southbound",
+        "regions": [
+          {
+            "id": "11",
+            "name": "Canterbury"
+          }
+        ],
+        "ways": [
+          {
+            "id": "799",
+            "name": "01S"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "86",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "rolleston-to-dunsandel",
+            "name": "Rolleston to Dunsandel",
+            "totalLength": "21.085"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-155"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171.902592,
+          -43.330601
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 158,
+        "currentMessage": "EXTREME FIRE[nl]DANGER[np]TOTAL FIRE[nl]BAN",
+        "description": "SH73 Springfield - Westbound",
+        "direction": "Westbound",
+        "identifier": "$WLG://signs/SGF01",
+        "lastUpdated": "2026-12-23T06:03:57.957+13:00",
+        "name": "SH73 Springfield - Westbound",
+        "regions": [
+          {
+            "id": "11",
+            "name": "Canterbury"
+          }
+        ],
+        "ways": [
+          {
+            "id": "835",
+            "name": "073"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "88",
+            "name": "SH73"
+          }
+        ],
+        "legs": [
+          {
+            "id": "sheffield-to-springfield",
+            "name": "Sheffield to Springfield",
+            "totalLength": "23.77"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-158"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           176.252752,
           -40.040806
         ]
@@ -393,7 +910,7 @@
         "description": "SH2 Takapau - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/TAK01",
-        "lastUpdated": "2026-12-22T18:00:26.507+13:00",
+        "lastUpdated": "2026-12-23T18:00:27.837+13:00",
         "name": "SH2 Takapau - Northbound",
         "regions": [
           {
@@ -429,46 +946,46 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          176.893515,
-          -37.998073
+          169.41414,
+          -44.836179
         ]
       },
       "properties": {
         "featureType": "vmssign",
-        "id": 205,
-        "currentMessage": "SH30 OWHATA[nl]ROAD CLOSED",
-        "description": "SH2 Awakeri - Westbound",
-        "direction": "Westbound",
-        "identifier": "$AKL://signs/AWA02",
-        "lastUpdated": "2026-12-23T01:33:57.453+13:00",
-        "name": "SH2 Awakeri - Westbound",
+        "id": 176,
+        "currentMessage": "TOTAL FIRE BAN[nl]NO FIREWORKS",
+        "description": "SH8 Tarras - Northbound",
+        "direction": "Northbound",
+        "identifier": "$WLG://signs/TRS01",
+        "lastUpdated": "2026-12-23T13:24:57.957+13:00",
+        "name": "SH8 Tarras - Northbound",
         "regions": [
           {
-            "id": "4",
-            "name": "Bay Of Plenty"
+            "id": "13",
+            "name": "Otago"
           }
         ],
         "ways": [
           {
-            "id": "367",
-            "name": "002"
+            "id": "997",
+            "name": "008"
           }
         ],
         "journeys": [
           {
-            "id": "42",
-            "name": "SH2"
+            "id": "108",
+            "name": "SH8"
           }
         ],
         "legs": [
           {
-            "id": "awakeri-to-taneatua",
-            "name": "Awakeri to Taneatua",
-            "totalLength": "13.02"
+            "id": "lindis-pass-to-tarras",
+            "name": "Lindis Pass to Tarras",
+            "totalLength": "32.74"
           }
         ],
         "type": "vms",
-        "uniq": "Traffic-time-sign-205"
+        "uniq": "Traffic-time-sign-176"
       }
     },
     {
@@ -476,46 +993,140 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          176.24542361004552,
-          -38.1666736278821
+          172.749876,
+          -43.074893
         ]
       },
       "properties": {
         "featureType": "vmssign",
-        "id": 219,
-        "currentMessage": "SH30 OWHATA[nl]ROAD CLOSED[nl]FOLLOW DETOUR",
-        "description": "SH5 Hemo Gorge - Northbound",
+        "id": 183,
+        "currentMessage": "EXTREME FIRE[nl]DANGER[np]TOTAL FIRE[nl]BAN",
+        "description": "SH1 Waipara - Northbound",
         "direction": "Northbound",
-        "identifier": "$AKL://signs/HEM02",
-        "lastUpdated": "2026-12-23T01:40:27.307+13:00",
-        "name": "SH5 Hemo Gorge - Northbound",
+        "identifier": "$WLG://signs/WAI01",
+        "lastUpdated": "2026-12-23T06:03:57.957+13:00",
+        "name": "SH1 Waipara - Northbound",
         "regions": [
           {
-            "id": "4",
-            "name": "Bay Of Plenty"
+            "id": "11",
+            "name": "Canterbury"
           }
         ],
         "ways": [
           {
-            "id": "385",
-            "name": "005"
+            "id": "783",
+            "name": "01S"
           }
         ],
         "journeys": [
           {
-            "id": "43",
-            "name": "SH5"
+            "id": "86",
+            "name": "SH1"
           }
         ],
         "legs": [
           {
-            "id": "whakarewarewa-rotorua-to-tumunui",
-            "name": "Whakarewarewa - Rotorua to Tumunui",
-            "totalLength": "11.602"
+            "id": "omihi-to-sefton",
+            "name": "Omihi to Sefton",
+            "totalLength": "36.56"
           }
         ],
         "type": "vms",
-        "uniq": "Traffic-time-sign-219"
+        "uniq": "Traffic-time-sign-183"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.926286,
+          -38.656471
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 184,
+        "currentMessage": "TOTAL FIRE BAN[nl]IN PLACE",
+        "description": "SH2 Waipaoa - Eastbound",
+        "direction": "Eastbound",
+        "identifier": "$WLG://signs/WAI02",
+        "lastUpdated": "2026-12-23T17:30:57.890+13:00",
+        "name": "SH2 Waipaoa - Eastbound",
+        "regions": [
+          {
+            "id": "5",
+            "name": "Gisborne"
+          }
+        ],
+        "ways": [
+          {
+            "id": "455",
+            "name": "002"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "53",
+            "name": "SH2"
+          }
+        ],
+        "legs": [
+          {
+            "id": "hexton-to-muriwai",
+            "name": "Hexton to Muriwai",
+            "totalLength": "18.073"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-184"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.491711,
+          -43.510663
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 201,
+        "currentMessage": "EXTREME FIRE[nl]DANGER[np]TOTAL FIRE[nl]BAN",
+        "description": "SH73 Yaldhurst - Westbound",
+        "direction": "Westbound",
+        "identifier": "$WLG://signs/YLD01",
+        "lastUpdated": "2026-12-23T06:03:57.957+13:00",
+        "name": "SH73 Yaldhurst - Westbound",
+        "regions": [
+          {
+            "id": "11",
+            "name": "Canterbury"
+          }
+        ],
+        "ways": [
+          {
+            "id": "829",
+            "name": "073"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "88",
+            "name": "SH73"
+          }
+        ],
+        "legs": [
+          {
+            "id": "russley-to-templeton",
+            "name": "Russley to Templeton",
+            "totalLength": "8.778"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-201"
       }
     },
     {
@@ -530,11 +1141,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 262,
-        "currentMessage": "HARBOUR BRIDGE:[nl]LANE 4 CLOSED",
+        "currentMessage": "HARBOUR BRIDGE:[nl]LANE 4 OPEN",
         "description": "SH1 Esmonde Rd - Southbound",
         "direction": "Southbound",
         "identifier": "$AKL://signs/V-001-0490-S",
-        "lastUpdated": "2026-12-22T21:00:28.043+13:00",
+        "lastUpdated": "2026-12-23T21:00:29.263+13:00",
         "name": "SH1 Esmonde Rd - Southbound",
         "regions": [
           {
@@ -577,11 +1188,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 263,
-        "currentMessage": "ROADWORKS:[nl]HARBOUR BRIDGE[nl]USE RIGHT LANES",
+        "currentMessage": "HARBOUR BRIDGE:[nl]LANE 4 OPEN",
         "description": "SH1 Fanshawe St - Northbound",
         "direction": "Northbound",
         "identifier": "$AKL://signs/V-001-0500-N",
-        "lastUpdated": "2026-12-22T20:55:57.857+13:00",
+        "lastUpdated": "2026-12-23T21:00:29.263+13:00",
         "name": "SH1 Fanshawe St - Northbound",
         "regions": [
           {
@@ -617,100 +1228,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          174.753028,
-          -36.849201
-        ]
-      },
-      "properties": {
-        "featureType": "vmssign",
-        "id": 264,
-        "currentMessage": "ROADWORKS:[nl]HARBOUR BRIDGE[nl]USE RIGHT LANES",
-        "description": "SH1 Victoria Park Tunnel - Northbound",
-        "direction": "Northbound",
-        "identifier": "$AKL://signs/V-001-0501-N",
-        "lastUpdated": "2026-12-22T20:56:27.927+13:00",
-        "name": "SH1 Victoria Park Tunnel - Northbound",
-        "regions": [
-          {
-            "id": "2",
-            "name": "Auckland"
-          }
-        ],
-        "ways": [
-          {
-            "id": "42",
-            "name": "01N"
-          }
-        ],
-        "journeys": [
-          {
-            "id": "3",
-            "name": "SH1"
-          }
-        ],
-        "legs": [
-          {
-            "id": "hobson-st-to-ahb",
-            "name": "Hobson St to AHB",
-            "totalLength": "4.5523160349539"
-          }
-        ],
-        "type": "vms",
-        "uniq": "Traffic-time-sign-264"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          176.411103,
-          -37.804955
-        ]
-      },
-      "properties": {
-        "featureType": "vmssign",
-        "id": 280,
-        "currentMessage": "SH30 OWHATA[nl]ROAD CLOSED[nl]FOLLOW DETOUR",
-        "description": "SH2 Paengaroa - Westbound",
-        "direction": "Westbound",
-        "identifier": "$AKL://signs/V-002-0070-W",
-        "lastUpdated": "2026-12-23T01:40:27.307+13:00",
-        "name": "SH2 Paengaroa - Westbound",
-        "regions": [
-          {
-            "id": "4",
-            "name": "Bay Of Plenty"
-          }
-        ],
-        "ways": [
-          {
-            "id": "363",
-            "name": "002"
-          }
-        ],
-        "journeys": [
-          {
-            "id": "42",
-            "name": "SH2"
-          }
-        ],
-        "legs": [
-          {
-            "id": "paengaroa-to-matata",
-            "name": "Paengaroa to Matata",
-            "totalLength": "34.278"
-          }
-        ],
-        "type": "vms",
-        "uniq": "Traffic-time-sign-280"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           174.749592,
           -36.812197
         ]
@@ -718,11 +1235,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 306,
-        "currentMessage": "HARBOUR BRIDGE:[nl]LANE 4 CLOSED",
+        "currentMessage": "HARBOUR BRIDGE:[nl]LANE 4 OPEN",
         "description": "Onewa Rd - Eastbound",
         "direction": "Eastbound",
         "identifier": "$AKL://signs/V-999-0400-N",
-        "lastUpdated": "2026-12-22T21:00:28.043+13:00",
+        "lastUpdated": "2026-12-23T21:00:29.263+13:00",
         "name": "Onewa Rd - Eastbound",
         "regions": [
           {
@@ -758,6 +1275,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          169.222986,
+          -45.037381
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 425,
+        "currentMessage": "TOTAL FIRE BAN[nl]NO FIREWORKS",
+        "description": null,
+        "direction": "Northwest",
+        "identifier": "$WLG://signs/CML01",
+        "lastUpdated": "2026-12-23T13:24:57.957+13:00",
+        "name": "Cromwell (N) VMS",
+        "regions": [
+          {
+            "id": "13",
+            "name": "Otago"
+          }
+        ],
+        "ways": [
+          {
+            "id": "999",
+            "name": "008"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "108",
+            "name": "SH8"
+          }
+        ],
+        "legs": [
+          {
+            "id": "tarras-to-northburn",
+            "name": "Tarras to Northburn",
+            "totalLength": "26.82"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-425"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           176.872937,
           -39.461489
         ]
@@ -769,7 +1333,7 @@
         "description": null,
         "direction": "Northbound",
         "identifier": "$WLG://signs/NPR01",
-        "lastUpdated": "2026-12-22T18:00:26.507+13:00",
+        "lastUpdated": "2026-12-23T18:00:27.837+13:00",
         "name": "Napier (N) VMS",
         "regions": [
           {
@@ -799,7 +1363,148 @@
         "type": "vms",
         "uniq": "Traffic-time-sign-428"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.973251,
+          -44.484035
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 430,
+        "currentMessage": "TOTAL FIRE BAN[nl]NO FIREWORKS",
+        "description": null,
+        "direction": "Northbound",
+        "identifier": "$WLG://signs/OMA02",
+        "lastUpdated": "2026-12-23T13:24:57.957+13:00",
+        "name": "Omarama (N) VMS",
+        "regions": [
+          {
+            "id": "13",
+            "name": "Otago"
+          }
+        ],
+        "ways": [
+          {
+            "id": "991",
+            "name": "008"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "108",
+            "name": "SH8"
+          }
+        ],
+        "legs": [
+          {
+            "id": "glenbrook-to-omarama",
+            "name": "Glenbrook to Omarama",
+            "totalLength": "26.61"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-430"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171.558894,
+          -42.847884
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 431,
+        "currentMessage": "EXTREME FIRE[nl]DANGER[np]TOTAL FIRE[nl]BAN",
+        "description": null,
+        "direction": "Southeast",
+        "identifier": "$WLG://signs/OTR01",
+        "lastUpdated": "2026-12-23T06:03:57.957+13:00",
+        "name": "Otira (SE) VMS",
+        "regions": [
+          {
+            "id": "12",
+            "name": "West Coast"
+          }
+        ],
+        "ways": [
+          {
+            "id": "965",
+            "name": "073"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "105",
+            "name": "SH73"
+          }
+        ],
+        "legs": [
+          {
+            "id": "otira-to-jacksons",
+            "name": "Otira to Jacksons",
+            "totalLength": "32.291"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-431"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171.560682,
+          -42.937201
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 462,
+        "currentMessage": "EXTREME FIRE[nl]DANGER[np]TOTAL FIRE[nl]BAN",
+        "description": "Arthurs Pass (NW) VMS_NEW",
+        "direction": "Northwest",
+        "identifier": "$WLG://signs/ARP02_NEW",
+        "lastUpdated": "2026-12-23T06:03:57.957+13:00",
+        "name": "Arthurs Pass (NW) VMS_NEW",
+        "regions": [
+          {
+            "id": "11",
+            "name": "Canterbury"
+          }
+        ],
+        "ways": [
+          {
+            "id": "839",
+            "name": "073"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "88",
+            "name": "SH73"
+          }
+        ],
+        "legs": [
+          {
+            "id": "lake-pearson-to-arthurs-pass",
+            "name": "Lake Pearson to Arthurs Pass",
+            "totalLength": "43.508"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-462"
+      }
     }
   ],
-  "lastUpdated": 1797949146
+  "lastUpdated": 1798034347
 }
