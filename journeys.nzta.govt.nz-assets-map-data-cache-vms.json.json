@@ -17,7 +17,7 @@
         "description": "SH59 Acheron T2 - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/ACHERON",
-        "lastUpdated": "2026-12-23T09:30:27.917+13:00",
+        "lastUpdated": "2026-12-24T09:30:29.087+13:00",
         "name": "SH59 Acheron T2 - Southbound",
         "regions": [
           {
@@ -100,53 +100,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          174.773682,
-          -41.297177
-        ]
-      },
-      "properties": {
-        "featureType": "vmssign",
-        "id": 5,
-        "currentMessage": "NEW ROAD[nl]LAYOUT[nl]AHEAD[np]TAKE[nl]EXTRA[nl]CARE",
-        "description": "SH1 Arthur Street - Northbound",
-        "direction": "Northbound",
-        "identifier": "$WLG://signs/ART01",
-        "lastUpdated": "2026-12-24T00:29:58.527+13:00",
-        "name": "SH1 Arthur Street - Northbound",
-        "regions": [
-          {
-            "id": "9",
-            "name": "Wellington"
-          }
-        ],
-        "ways": [
-          {
-            "id": "106",
-            "name": "01N"
-          }
-        ],
-        "journeys": [
-          {
-            "id": "10",
-            "name": "SH1"
-          }
-        ],
-        "legs": [
-          {
-            "id": "evans-bay-to-basin-reserve",
-            "name": "Evans Bay to Basin Reserve",
-            "totalLength": "3.745"
-          }
-        ],
-        "type": "vms",
-        "uniq": "Traffic-time-sign-5"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           172.92805,
           -43.750827
         ]
@@ -194,6 +147,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          175.318848,
+          -41.115936
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 42,
+        "currentMessage": "REMUTAKA HILL[nl]WIND GUSTS[nl]TAKE EXTRA CARE",
+        "description": "SH2 Featherston - Southbound",
+        "direction": "Southbound",
+        "identifier": "$WLG://signs/FTH01",
+        "lastUpdated": "2026-12-24T23:12:30.610+13:00",
+        "name": "SH2 Featherston - Southbound",
+        "regions": [
+          {
+            "id": "9",
+            "name": "Wellington"
+          }
+        ],
+        "ways": [
+          {
+            "id": "73",
+            "name": "002"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "9",
+            "name": "SH2"
+          }
+        ],
+        "legs": [
+          {
+            "id": "featherston-to-upper-hutt",
+            "name": "Featherston to Upper Hutt",
+            "totalLength": "31.735"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-42"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           174.866834,
           -41.090197
         ]
@@ -205,7 +205,7 @@
         "description": "SH59 Goat Point T2 - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/GOATPT",
-        "lastUpdated": "2026-12-22T03:52:25.707+13:00",
+        "lastUpdated": "2026-12-24T08:20:59.110+13:00",
         "name": "SH59 Goat Point T2 - Northbound",
         "regions": [
           {
@@ -346,7 +346,7 @@
         "description": "SH2 Hastings - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/HSG01",
-        "lastUpdated": "2026-12-23T18:00:27.837+13:00",
+        "lastUpdated": "2026-12-24T18:00:29.110+13:00",
         "name": "SH2 Hastings - Southbound",
         "regions": [
           {
@@ -382,6 +382,100 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          169.044828,
+          -43.859523
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 60,
+        "currentMessage": "SH6 HOKITIKA[nl]ROAD CLOSED[nl]USE ALT ROUTE",
+        "description": "SH6 Haast Northbound",
+        "direction": "Northbound",
+        "identifier": "$WLG://signs/HST02",
+        "lastUpdated": "2026-12-24T15:41:29.070+13:00",
+        "name": "SH6 Haast Northbound",
+        "regions": [
+          {
+            "id": "12",
+            "name": "West Coast"
+          }
+        ],
+        "ways": [
+          {
+            "id": "941",
+            "name": "006"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "100",
+            "name": "SH6"
+          }
+        ],
+        "legs": [
+          {
+            "id": "haast-to-mount-aspiring-national-park",
+            "name": "Haast to Mount Aspiring National Park",
+            "totalLength": "63.392"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-60"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          171.936946,
+          -41.857508
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 66,
+        "currentMessage": "SH6 HOKITIKA[nl]ROAD CLOSED[np]SH6 HOKITIKA[nl]USE ALT ROUTE",
+        "description": "SH6 Inangahua - Westbound",
+        "direction": "Westbound",
+        "identifier": "$WLG://signs/INA01",
+        "lastUpdated": "2026-12-24T15:41:29.070+13:00",
+        "name": "SH6 Inangahua - Westbound",
+        "regions": [
+          {
+            "id": "12",
+            "name": "West Coast"
+          }
+        ],
+        "ways": [
+          {
+            "id": "905",
+            "name": "006"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "100",
+            "name": "SH6"
+          }
+        ],
+        "legs": [
+          {
+            "id": "buller-gorge-to-lower-buller",
+            "name": "Buller Gorge to Lower Buller",
+            "totalLength": "44.804"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-66"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           174.868925,
           -41.083817
         ]
@@ -393,7 +487,7 @@
         "description": "SH59 James Street T2 - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/JAMESST",
-        "lastUpdated": "2026-12-23T09:30:27.917+13:00",
+        "lastUpdated": "2026-12-24T09:30:29.087+13:00",
         "name": "SH59 James Street T2 - Southbound",
         "regions": [
           {
@@ -422,53 +516,6 @@
         ],
         "type": "vms",
         "uniq": "Traffic-time-sign-69"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          174.771111,
-          -41.295038
-        ]
-      },
-      "properties": {
-        "featureType": "vmssign",
-        "id": 75,
-        "currentMessage": "NEW ROAD[nl]LAYOUT AHEAD[nl]TAKE EXTRA CARE",
-        "description": "SH1 Karo Drive - Northbound",
-        "direction": "Northbound",
-        "identifier": "$WLG://signs/KARO-NB",
-        "lastUpdated": "2026-12-24T00:29:28.463+13:00",
-        "name": "SH1 Karo Drive - Northbound",
-        "regions": [
-          {
-            "id": "9",
-            "name": "Wellington"
-          }
-        ],
-        "ways": [
-          {
-            "id": "106",
-            "name": "01N"
-          }
-        ],
-        "journeys": [
-          {
-            "id": "10",
-            "name": "SH1"
-          }
-        ],
-        "legs": [
-          {
-            "id": "evans-bay-to-basin-reserve",
-            "name": "Evans Bay to Basin Reserve",
-            "totalLength": "3.745"
-          }
-        ],
-        "type": "vms",
-        "uniq": "Traffic-time-sign-75"
       }
     },
     {
@@ -534,7 +581,7 @@
         "description": "SH59 Marina T2 - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/MARINA",
-        "lastUpdated": "2026-12-23T18:00:57.890+13:00",
+        "lastUpdated": "2026-12-24T18:00:59.140+13:00",
         "name": "SH59 Marina T2 - Northbound",
         "regions": [
           {
@@ -805,6 +852,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          175.200101,
+          -41.078638
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 152,
+        "currentMessage": "REMUTAKA HILL[nl]WIND GUSTS[np]REMUTAKA HILL[nl]TAKE EXTRA CARE",
+        "description": "SH2 Remutaka Hill - Northbound",
+        "direction": "Northbound",
+        "identifier": "$WLG://signs/RIH01",
+        "lastUpdated": "2026-12-24T23:12:30.610+13:00",
+        "name": "SH2 Remutaka Hill - Northbound",
+        "regions": [
+          {
+            "id": "9",
+            "name": "Wellington"
+          }
+        ],
+        "ways": [
+          {
+            "id": "73",
+            "name": "002"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "9",
+            "name": "SH2"
+          }
+        ],
+        "legs": [
+          {
+            "id": "featherston-to-upper-hutt",
+            "name": "Featherston to Upper Hutt",
+            "totalLength": "31.735"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-152"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           172.360768,
           -43.597789
         ]
@@ -910,7 +1004,7 @@
         "description": "SH2 Takapau - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/TAK01",
-        "lastUpdated": "2026-12-23T18:00:27.837+13:00",
+        "lastUpdated": "2026-12-24T18:00:29.110+13:00",
         "name": "SH2 Takapau - Northbound",
         "regions": [
           {
@@ -1145,7 +1239,7 @@
         "description": "SH1 Esmonde Rd - Southbound",
         "direction": "Southbound",
         "identifier": "$AKL://signs/V-001-0490-S",
-        "lastUpdated": "2026-12-23T21:00:29.263+13:00",
+        "lastUpdated": "2026-12-24T22:58:30.667+13:00",
         "name": "SH1 Esmonde Rd - Southbound",
         "regions": [
           {
@@ -1192,7 +1286,7 @@
         "description": "SH1 Fanshawe St - Northbound",
         "direction": "Northbound",
         "identifier": "$AKL://signs/V-001-0500-N",
-        "lastUpdated": "2026-12-23T21:00:29.263+13:00",
+        "lastUpdated": "2026-12-24T21:00:30.620+13:00",
         "name": "SH1 Fanshawe St - Northbound",
         "regions": [
           {
@@ -1239,7 +1333,7 @@
         "description": "Onewa Rd - Eastbound",
         "direction": "Eastbound",
         "identifier": "$AKL://signs/V-999-0400-N",
-        "lastUpdated": "2026-12-23T21:00:29.263+13:00",
+        "lastUpdated": "2026-12-24T22:58:30.667+13:00",
         "name": "Onewa Rd - Eastbound",
         "regions": [
           {
@@ -1333,7 +1427,7 @@
         "description": null,
         "direction": "Northbound",
         "identifier": "$WLG://signs/NPR01",
-        "lastUpdated": "2026-12-23T18:00:27.837+13:00",
+        "lastUpdated": "2026-12-24T18:00:29.110+13:00",
         "name": "Napier (N) VMS",
         "regions": [
           {
@@ -1470,11 +1564,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 462,
-        "currentMessage": "EXTREME FIRE[nl]DANGER[np]TOTAL FIRE[nl]BAN",
+        "currentMessage": "SH6 HOKITIKA[nl]ROAD CLOSED[nl]USE ALT ROUTE",
         "description": "Arthurs Pass (NW) VMS_NEW",
         "direction": "Northwest",
         "identifier": "$WLG://signs/ARP02_NEW",
-        "lastUpdated": "2026-12-23T06:03:57.957+13:00",
+        "lastUpdated": "2026-12-24T15:40:59.447+13:00",
         "name": "Arthurs Pass (NW) VMS_NEW",
         "regions": [
           {
@@ -1506,5 +1600,5 @@
       }
     }
   ],
-  "lastUpdated": 1798034347
+  "lastUpdated": 1798121045
 }
