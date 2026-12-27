@@ -17,7 +17,7 @@
         "description": "SH59 Acheron T2 - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/ACHERON",
-        "lastUpdated": "2026-12-26T11:25:31.803+13:00",
+        "lastUpdated": "2026-12-27T17:30:03.153+13:00",
         "name": "SH59 Acheron T2 - Southbound",
         "regions": [
           {
@@ -111,7 +111,7 @@
         "description": "SH2 Hastings - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/HSG01",
-        "lastUpdated": "2026-12-26T18:00:31.747+13:00",
+        "lastUpdated": "2026-12-27T18:00:02.587+13:00",
         "name": "SH2 Hastings - Southbound",
         "regions": [
           {
@@ -158,7 +158,7 @@
         "description": "SH59 James Street T2 - Southbound",
         "direction": "Southbound",
         "identifier": "$WLG://signs/JAMESST",
-        "lastUpdated": "2026-12-26T11:25:31.803+13:00",
+        "lastUpdated": "2026-12-27T17:30:33.147+13:00",
         "name": "SH59 James Street T2 - Southbound",
         "regions": [
           {
@@ -252,7 +252,7 @@
         "description": "SH59 Marina T2 - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/MARINA",
-        "lastUpdated": "2026-12-26T11:26:01.960+13:00",
+        "lastUpdated": "2026-12-27T14:04:02.553+13:00",
         "name": "SH59 Marina T2 - Northbound",
         "regions": [
           {
@@ -487,7 +487,7 @@
         "description": "SH2 Takapau - Northbound",
         "direction": "Northbound",
         "identifier": "$WLG://signs/TAK01",
-        "lastUpdated": "2026-12-26T18:00:02.007+13:00",
+        "lastUpdated": "2026-12-27T18:00:02.587+13:00",
         "name": "SH2 Takapau - Northbound",
         "regions": [
           {
@@ -570,53 +570,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          174.829988,
-          -41.177648
-        ]
-      },
-      "properties": {
-        "featureType": "vmssign",
-        "id": 178,
-        "currentMessage": "SH1 GLENSIDE[nl]BREAKDOWN[np]SH1 GLENSIDE[nl]TAKE EXTRA CARE",
-        "description": "SH1 Tawa - Southbound",
-        "direction": "Southbound",
-        "identifier": "$WLG://signs/TWA01",
-        "lastUpdated": "2026-12-26T21:21:33.040+13:00",
-        "name": "SH1 Tawa - Southbound",
-        "regions": [
-          {
-            "id": "9",
-            "name": "Wellington"
-          }
-        ],
-        "ways": [
-          {
-            "id": "1241",
-            "name": "01N"
-          }
-        ],
-        "journeys": [
-          {
-            "id": "10",
-            "name": "SH1"
-          }
-        ],
-        "legs": [
-          {
-            "id": "keneperu-interchange-to-tawa",
-            "name": "Keneperu Interchange to Tawa",
-            "totalLength": "3.4135878466787"
-          }
-        ],
-        "type": "vms",
-        "uniq": "Traffic-time-sign-178"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           177.926286,
           -38.656471
         ]
@@ -671,11 +624,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 228,
-        "currentMessage": "SLIPPERY ROAD[nl]REDUCE SPEED",
+        "currentMessage": "POOR VISIBILITY[nl]REDUCE SPEED",
         "description": "SH29 Kaimais - Westbound",
         "direction": "Westbound",
         "identifier": "$AKL://signs/KAM01",
-        "lastUpdated": "2026-12-26T21:46:03.123+13:00",
+        "lastUpdated": "2026-12-27T20:32:04.073+13:00",
         "name": "SH29 Kaimais - Westbound",
         "regions": [
           {
@@ -718,11 +671,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 229,
-        "currentMessage": "SLIPPERY ROAD[nl]REDUCE SPEED",
+        "currentMessage": "POOR VISIBILITY[nl]REDUCE SPEED",
         "description": "SH29 Kaimais - Eastbound",
         "direction": "Eastbound",
         "identifier": "$AKL://signs/KAM02",
-        "lastUpdated": "2026-12-26T21:46:03.123+13:00",
+        "lastUpdated": "2026-12-27T20:31:33.877+13:00",
         "name": "SH29 Kaimais - Eastbound",
         "regions": [
           {
@@ -765,11 +718,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 230,
-        "currentMessage": "SLIPPERY ROAD[nl]REDUCE SPEED",
+        "currentMessage": "POOR VISIBILITY[nl]REDUCE SPEED",
         "description": "SH29 Kaimais Lower - Westbound",
         "direction": "Westbound",
         "identifier": "$AKL://signs/KAM03",
-        "lastUpdated": "2026-12-26T21:46:03.123+13:00",
+        "lastUpdated": "2026-12-27T20:32:04.073+13:00",
         "name": "SH29 Kaimais Lower - Westbound",
         "regions": [
           {
@@ -798,6 +751,53 @@
         ],
         "type": "vms",
         "uniq": "Traffic-time-sign-230"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          173.967742,
+          -35.364803
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 250,
+        "currentMessage": "SH15 KAIKOHE[nl]INCIDENT:[nl]ROAD BLOCKED[nl]DETOUR VIA SH1",
+        "description": "SH1 Pakaraka - Northbound",
+        "direction": "Northbound",
+        "identifier": "$AKL://signs/PKA01",
+        "lastUpdated": "2026-12-28T02:14:34.370+13:00",
+        "name": "SH1 Pakaraka - Northbound",
+        "regions": [
+          {
+            "id": "1",
+            "name": "Northland"
+          }
+        ],
+        "ways": [
+          {
+            "id": "165",
+            "name": "01N"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "18",
+            "name": "SH1"
+          }
+        ],
+        "legs": [
+          {
+            "id": "ohaeawai-to-waiomio",
+            "name": "Ohaeawai to Waiomio",
+            "totalLength": "30.208"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-250"
       }
     },
     {
@@ -1181,6 +1181,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          174.832772,
+          -36.98491
+        ]
+      },
+      "properties": {
+        "featureType": "vmssign",
+        "id": 295,
+        "currentMessage": "MASSEY RD CLOSED[nl]26 DEC - 31 DEC[nl]USE SH20A[np]MASSEY RD CLOSED[nl]26 DEC - 31 DEC[nl]FOLLOW DETOUR",
+        "description": "SH20 Portage Rd - Northbound",
+        "direction": "Northbound",
+        "identifier": "$AKL://signs/V-020-0510-N",
+        "lastUpdated": "2026-12-27T14:39:03.200+13:00",
+        "name": "SH20 Portage Rd - Northbound",
+        "regions": [
+          {
+            "id": "2",
+            "name": "Auckland"
+          }
+        ],
+        "ways": [
+          {
+            "id": "49",
+            "name": "020"
+          }
+        ],
+        "journeys": [
+          {
+            "id": "4",
+            "name": "SH20"
+          }
+        ],
+        "legs": [
+          {
+            "id": "waterview-to-onehunga",
+            "name": "Waterview to Onehunga",
+            "totalLength": "9.7113018527206"
+          }
+        ],
+        "type": "vms",
+        "uniq": "Traffic-time-sign-295"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           174.794207,
           -36.967992
         ]
@@ -1286,7 +1333,7 @@
         "description": "SH1 - SCI - Scotts (N) VMS",
         "direction": "Northbound",
         "identifier": "$AKL://signs/V-001-6050-N",
-        "lastUpdated": "2026-12-26T06:45:31.913+13:00",
+        "lastUpdated": "2026-12-27T23:26:34.357+13:00",
         "name": "SH1 - SCI - Scotts (N) VMS",
         "regions": [
           {
@@ -1376,11 +1423,11 @@
       "properties": {
         "featureType": "vmssign",
         "id": 428,
-        "currentMessage": "SH2 & SH5[nl]SLIPPERY SURFACE[nl]TAKE EXTRA CARE",
+        "currentMessage": "TOTAL FIRE BAN[nl]IN PLACE",
         "description": null,
         "direction": "Northbound",
         "identifier": "$WLG://signs/NPR01",
-        "lastUpdated": "2026-12-26T17:59:31.790+13:00",
+        "lastUpdated": "2026-12-27T18:00:02.587+13:00",
         "name": "Napier (N) VMS",
         "regions": [
           {
@@ -1459,5 +1506,5 @@
       }
     }
   ],
-  "lastUpdated": 1798291506
+  "lastUpdated": 1798378626
 }
